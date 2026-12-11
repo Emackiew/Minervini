@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .env
 regime_backtest/data_cache.pkl
+regime_backtest/data_cache_ndx.pkl

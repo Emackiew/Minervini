@@ -1,0 +1,32 @@
+<h2 style="margin-top:4px;border:none">Verdict in plain English</h2>
+<p><b>The 200D rule on TQQQ works in the real data. The ATR trailing stop does not improve it, and the long synthetic history shows a risk the real data never tested.</b></p>
+<table>
+<thead><tr><th>CAGR / max drawdown</th><th>200D + ATR trail (as asked)</th><th>Pure 200D, no ATR</th><th>Buy &amp; hold TQQQ</th><th>Buy &amp; hold QQQ</th></tr></thead>
+<tbody>
+<tr><td><b>Real TQQQ, Nov 2010 →</b></td><td>26.4% / −47%</td><td><b>31.8% / −48%</b></td><td>35.5% / −82%</td><td>17.7% / −35%</td></tr>
+<tr><td>Synthetic 1986–1999</td><td>26.6% / −59%</td><td>29.3% / −65%</td><td>53.6% / −84%</td><td>26.9% / −40%</td></tr>
+<tr><td><b>Synthetic 2000–2009</b></td><td><b>−13.8%/yr / −88%</b></td><td>−5.9%/yr / −84%</td><td>−46.8%/yr / −100%</td><td>−6.8%/yr / −83%</td></tr>
+<tr><td>Synthetic 2010 →</td><td>28.6% / −47%</td><td>29.0% / −53%</td><td>37.3% / −81%</td><td>17.7% / −35%</td></tr>
+</tbody></table>
+<p><b>The ATR stop fails the pre-registered test.</b> It had a better Calmar than the pure 200D rule in only 1 of 4 windows. Across the sensitivity grid it beat the pure rule in 4 of 24 settings on real TQQQ and 11 of 24 on the synthetic history. It does exactly what you'd hope in a sudden crash: in Feb–Mar 2020 it had already sold, so it lost 15% while the pure rule lost 41%. But it sells strong trends early and then waits for a 20-day breakout to buy back. That cost 2021 (+38% vs +83%), 2017 and 2025 (−2% vs +22%). In early 2000 it sold at +65%, bought back on a breakout in February and lost 60% on that one trade. Overall it adds trades, with 26 loss exits re-bought within 30 days, and lowers returns without lowering the max drawdown.</p>
+<p><b>The biggest risk is a 2000-style bubble collapse.</b> After a parabolic run, TQQQ's own 200D sits far below the price, so the exit comes very late. On the synthetic data, 2000 alone was −80% for the rule as asked and −63% for the pure rule. The 2000–2009 decade lost money for every version. The real-TQQQ history, 2010 onward, never contains this kind of market, which is why the real results look so good.</p>
+<h3>Test-quality issues (you asked for all of them)</h3>
+<ol>
+<li><b>The real sample is one regime.</b> Real TQQQ covers 16 years of mostly bull market with only two real bears (Q4 2018 and 2022). That gives 46–59 trades and only 16 ATR exits, far too few to separate a 5-point CAGR difference from luck.</li>
+<li><b>The long history is synthetic.</b> The 3× formula ran about 1.6 points a year <i>better</i> than real TQQQ in 2010–2026. Before 1999 it uses the Nasdaq-100 price index, which leaves out dividends. Fills before 1999 are at the next close because there's no real open. Synthetic high and low prices (used for ATR) are estimated. In-sample, it doesn't overstate badly, but treat the pre-2010 numbers as approximate.</li>
+<li><b>Selection and hindsight bias.</b> TQQQ, Nasdaq and the 200D are all the famous winners of the last 15 years. Tests built on what already worked flatter the strategy.</li>
+<li><b>Signals use exact closing prices.</b> Live, you either act on the next morning's open (what I tested) or just before the close with a nearly-final price. Next-close fills gave the same 26.4% CAGR for the rule as asked and 29.3% instead of 31.8% for the pure rule, so the fill assumption is worth about 0–2.5 points a year.</li>
+<li><b>Gap risk is real and unprotected.</b> The worst single days for the strategy were −21% to −26% (Apr 2000, Oct 1997). Stops are checked on closes, so a gap goes straight through them. In Oct 1987 the rule sold one trading day before the −15% day; that was luck, not design. A Nasdaq drop of about 33% in one day would wipe out TQQQ entirely. That has never happened, but it is the tail risk.</li>
+<li><b>The 10-year range is wide.</b> A block bootstrap of the 1986 → history gives a median of about 17–21% CAGR. The bad 5% of 10-year paths are about −6% to −7% a year, and nearly 90% of paths include a drawdown worse than −50%. Expect a −50% drawdown at some point. It isn't a rare event for this strategy.</li>
+<li><b>Taxes and whipsaw.</b> The win rate is only 37–39%. Many 1–3 day round trips happen near the 200D, for example in 2011, 2016, 2019, 2023 and March 2026. More than 90% of holds are under a year, and 19–26 loss exits were re-bought within 30 days, which creates wash sales. In a taxable account this matters a lot, and the backtest doesn't model it.</li>
+<li><b>Live-trading details.</b> Robinhood has no native chandelier or ATR stop. The rule needs a daily check after the close and then an order, by hand or through an agent. Taxes and fund risks, like ProShares closing or reverse-splitting TQQQ, aren't modeled.</li>
+</ol>
+<h3>If you want to deploy something within a year</h3>
+<ul>
+<li><b>Drop the ATR layer.</b> It added trades and taxes without adding protection.</li>
+<li><b>Size the position for a −60% to −85% drawdown.</b> If losing most of this pool would change your life, it's too big. The real data's −48% is the floor of what to expect, not the ceiling.</li>
+<li><b>The open problem is the late exit after bubbles.</b> One candidate is a second, faster exit based on QQQ itself, for example QQQ below its 200D. If you want to explore that, it should be pre-registered as a new version and tested before you rely on it. I didn't change the rules here after seeing results.</li>
+<li><b>Paper-trade it for 3–6 months first</b> with the exact daily routine you'd use live. That catches execution and data issues a backtest can't.</li>
+</ul>
+<p><b>Today (Dec 10, 2026):</b> the rule is <b>in cash</b>. It sold on Nov 2 on a 200D break. TQQQ is at 44.38, 32% below its 200D (65.59), so re-entry is not close.</p>
+<p class="small">Research for Evan to judge, not a recommendation.</p>

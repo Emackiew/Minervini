@@ -38,3 +38,19 @@ Outputs are in `output/v2/`:
 - `sensitivity_v2_*.csv`
 
 The hand-written verdict is in `v2_verdict.html`.
+
+## TQQQ 200D trend + ATR trailing exit
+
+The rules were pre-registered in `TQQQ_TREND_SPEC.md` (commit f16b01b).
+
+```bash
+python tqqq_trend.py      # real TQQQ 2010+, synthetic 3x Nasdaq-100 1985+, 24-combo sensitivity, bootstrap (~10 s)
+```
+
+Outputs are in `output/tqqq_trend/`:
+- `tqqq_trend_report.html`
+- `trades_*.csv`
+- `daily_real.csv`
+- `sensitivity_*.csv`
+
+The hand-written verdict is in `tqqq_trend_verdict.html`.

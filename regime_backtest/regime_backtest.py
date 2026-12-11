@@ -798,7 +798,7 @@ CSS = """
 body{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:1180px;margin:24px auto;padding:0 18px;color:#1d2430;line-height:1.45}
 h1{margin-bottom:2px} h2{border-bottom:2px solid #e4e7ec;padding-bottom:4px;margin-top:34px} h3{margin-bottom:6px}
 .sub{color:#5a6575;margin-top:0} img{max-width:100%;border:1px solid #eef0f3;border-radius:6px;margin:6px 0 14px}
-table{border-collapse:collapse;font-size:12.5px;margin:8px 0 16px;width:auto} th,td{padding:4px 9px;border-bottom:1px solid #e9ecef;text-align:right}
+table{border-collapse:collapse;font-size:12.5px;margin:8px 0 16px;width:auto;display:block;overflow-x:auto} th,td{padding:4px 9px;border-bottom:1px solid #e9ecef;text-align:right}
 th{background:#f5f7fa;text-align:right} td:first-child,th:first-child{text-align:left} td.neg{color:#b02a2a}
 .verdict{background:#f6f8fb;border-left:4px solid #1f4e9c;padding:10px 18px;border-radius:4px}
 .warn{background:#fff7e6;border-left:4px solid #f2b134;padding:8px 16px;border-radius:4px}
@@ -994,6 +994,8 @@ def build_html(sections, val, rh, sens_html, cur_head, cur_tbl, notes, m, runs) 
 <h3>Taxable-account diagnostics (rough; position = an instrument going from 0 to held to 0)</h3>{S['tax']}
 """
     return f"""<!DOCTYPE html><html><head><meta charset='utf-8'><title>QQQ 4-regime rotation backtest</title>
+<meta name='claude:search' content='A backtest report for a rules-based QQQ regime rotation strategy that switches between SPMO, TQQQ, cash and SQQQ. It opens with a plain-English verdict, followed by log-scale equity curves, drawdown charts, regime-shaded price charts, SQQQ trade markers, metrics tables, crisis windows, a sensitivity grid and the current regime status.'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
 <style>{CSS}</style></head><body>
 <h1>QQQ 4-regime rotation: SPMO / TQQQ / cash / SQQQ</h1>
 <p class='sub'>Backtest through the {asof} close. Research for Evan to judge, not advice. Signals: QQQ, VIX, VIX3M daily closes; fills at next open; 5 bps slippage per side.</p>

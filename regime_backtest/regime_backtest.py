@@ -79,8 +79,8 @@ CFG = Config()
 
 REAL_START = "2015-10-14"   # SPMO listed 2015-10-12; first two days are stale zero-volume prints
 EXT_START = "2000-01-03"
-DATA_START = "1998-01-01"
-TICKERS = ["QQQ", "TQQQ", "SQQQ", "SPMO", "SPY", "^VIX", "^VIX3M", "^VXV", "^IRX"]
+DATA_START = "1990-01-01"
+TICKERS = ["QQQ", "TQQQ", "SQQQ", "SPMO", "SPY", "UPRO", "^VIX", "^VIX3M", "^VXV", "^IRX"]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, "output")
@@ -357,7 +357,8 @@ def target_weights(reg: pd.DataFrame, cfg: Config) -> pd.DataFrame:
 # PORTFOLIO ENGINE
 # =============================================================================
 def simulate(inst: dict, rf_annual: pd.Series, targets: pd.DataFrame, start: str, cfg: Config,
-             force_rebal: pd.Series | None = None, drift_band: float | None = None, label: str = ""):
+             force_rebal: pd.Series | None = None, drift_band: float | None = None, label: str = "",
+             trade_on_change: bool = True):
     """targets: weights decided at each close (cols = tickers + CASH). Trades at next open."""
     drift_band = cfg.drift_band if drift_band is None else drift_band
     idx = targets.index[targets.index >= pd.Timestamp(start)]
@@ -409,7 +410,7 @@ def simulate(inst: dict, rf_annual: pd.Series, targets: pd.DataFrame, start: str
         w_now = np.append(hold, cash) / V
         wts[i] = w_now
         tgt = T[i]
-        if not np.allclose(tgt, cur_target):
+        if trade_on_change and not np.allclose(tgt, cur_target):
             pending, pending_reason = tgt.copy(), "regime/sleeve change"
         elif force[i]:
             pending, pending_reason = tgt.copy(), "scheduled"
@@ -640,14 +641,15 @@ def shade_regimes(ax, reg: pd.Series):
         ax.axvspan(g.index[0], g.index[-1] + pd.Timedelta(days=1), color=REGIME_COLORS[g.iloc[0]], alpha=0.28, lw=0)
 
 
-def chart_regimes(d: pd.DataFrame, reg: pd.Series, title: str) -> str:
+def chart_regimes(d: pd.DataFrame, reg: pd.Series, title: str, states=None, xlabel="QQQ") -> str:
+    states = states or REGIMES
     fig, ax = plt.subplots(figsize=(11, 4.2))
     shade_regimes(ax, reg)
-    ax.plot(d.index, d["qqq"], color="black", lw=0.9, label="QQQ")
+    ax.plot(d.index, d["qqq"], color="black", lw=0.9, label=xlabel)
     ax.plot(d.index, d["sma200"], color="#444", lw=0.8, ls="--", label="200D SMA")
     ax.set_yscale("log"); ax.set_title(title, loc="left", fontweight="bold")
-    handles = [plt.Rectangle((0, 0), 1, 1, color=REGIME_COLORS[k], alpha=0.5) for k in REGIMES]
-    l1 = ax.legend(handles, REGIMES, loc="upper left", ncol=4, fontsize=8)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=REGIME_COLORS[k], alpha=0.5) for k in states]
+    l1 = ax.legend(handles, states, loc="upper left", ncol=4, fontsize=8)
     ax.add_artist(l1); ax.legend(loc="lower right", fontsize=8)
     fig.tight_layout()
     return fig_to_b64(fig)

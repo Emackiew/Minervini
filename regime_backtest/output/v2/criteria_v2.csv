@@ -1,0 +1,13 @@
+Test set,Criterion,Value,Pass
+"QQQ, real ETFs (2015 →)  [in-sample]",Calmar > always-on 50/50,0.49 vs 0.48,✅
+"QQQ, real ETFs (2015 →)  [in-sample]",Max DD no worse than −40%,-34.6%,✅
+"QQQ, real ETFs (2015 →)  [in-sample]",< 4 switches / yr,9.5,❌
+"QQQ, real ETFs (2015 →)  [in-sample]",Calmar > simple 200D rule,0.49 vs 0.60,❌
+"QQQ, extended 2000 → (synthetic TQQQ, SPY proxy for SPMO)  [in-sample]",Calmar > always-on 50/50,0.24 vs 0.08,✅
+"QQQ, extended 2000 → (synthetic TQQQ, SPY proxy for SPMO)  [in-sample]",Max DD no worse than −40%,-39.3%,✅
+"QQQ, extended 2000 → (synthetic TQQQ, SPY proxy for SPMO)  [in-sample]",< 4 switches / yr,9.3,❌
+"QQQ, extended 2000 → (synthetic TQQQ, SPY proxy for SPMO)  [in-sample]",Calmar > simple 200D rule,0.24 vs 0.13,✅
+"S&P 500 out-of-sample, 1994 → (SPY core, synthetic 3× SPY)  [main test]",Calmar > always-on 50/50,0.30 vs 0.16,✅
+"S&P 500 out-of-sample, 1994 → (SPY core, synthetic 3× SPY)  [main test]",Max DD no worse than −40%,-35.8%,✅
+"S&P 500 out-of-sample, 1994 → (SPY core, synthetic 3× SPY)  [main test]",< 4 switches / yr,7.9,❌
+"S&P 500 out-of-sample, 1994 → (SPY core, synthetic 3× SPY)  [main test]",Calmar > simple 200D rule,0.30 vs 0.23,✅

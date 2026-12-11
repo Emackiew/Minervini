@@ -21,3 +21,20 @@ All parameters live in the `Config` dataclass at the top of `regime_backtest.py`
 | `output/sensitivity_grid_*.csv` | All 81 parameter combinations |
 | `verdict.html`, `assumptions.html` | Hand-written text pulled into the report |
 | `robinhood_spotcheck.json` | Closes pulled with read-only Robinhood MCP calls, used for the cross-check |
+
+## v2 (Leveraged / Unleveraged / Cash, no SQQQ)
+
+The rules were pre-registered in `V2_SPEC.md` (commit 000e72d) before any v2 run.
+
+```bash
+python regime_v2.py                  # QQQ real, QQQ extended, S&P 500 out-of-sample + 81-combo sensitivity (~30 s)
+```
+
+Outputs are in `output/v2/`:
+- `regime_v2_report.html`
+- `criteria_v2.csv` (pass/fail against the pre-registered criteria)
+- `daily_states_v2_*.csv`
+- `trades_v2_*.csv`
+- `sensitivity_v2_*.csv`
+
+The hand-written verdict is in `v2_verdict.html`.

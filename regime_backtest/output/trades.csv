@@ -46,7 +46,7 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2018-05-09,real-A-tbill,SPMO,BUY,99.95,33.2218,regime/sleeve change
 2018-05-23,real-A-tbill,SPMO,SELL,-50.025,33.6766,regime/sleeve change
 2018-05-23,real-A-tbill,TQQQ,BUY,49.975,6.2761,regime/sleeve change
-2018-08-28,real-A-tbill,SPMO,BUY,5.153,36.398,drift > band
+2018-08-28,real-A-tbill,SPMO,BUY,5.153,36.3979,drift > band
 2018-08-28,real-A-tbill,TQQQ,SELL,-5.158,8.3429,drift > band
 2018-10-10,real-A-tbill,SPMO,SELL,-52.416,35.915,regime/sleeve change
 2018-10-10,real-A-tbill,TQQQ,SELL,-47.584,7.4732,regime/sleeve change
@@ -67,14 +67,14 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2019-10-02,real-A-tbill,TQQQ,SELL,-48.271,7.0035,regime/sleeve change
 2019-10-16,real-A-tbill,SPMO,BUY,99.95,37.1257,regime/sleeve change
 2019-10-30,real-A-tbill,SPMO,SELL,-50.025,37.3433,regime/sleeve change
-2019-10-30,real-A-tbill,TQQQ,BUY,49.975,8.1574,regime/sleeve change
+2019-10-30,real-A-tbill,TQQQ,BUY,49.975,8.1575,regime/sleeve change
 2019-12-27,real-A-tbill,SPMO,BUY,5.306,39.1431,drift > band
 2019-12-27,real-A-tbill,TQQQ,SELL,-5.312,10.5821,drift > band
 2020-02-20,real-A-tbill,SPMO,BUY,5.265,41.7516,drift > band
 2020-02-20,real-A-tbill,TQQQ,SELL,-5.27,13.9454,drift > band
 2020-02-26,real-A-tbill,SPMO,SELL,-5.355,39.3971,drift > band
 2020-02-26,real-A-tbill,TQQQ,BUY,5.35,10.6142,drift > band
-2020-02-28,real-A-tbill,SPMO,SELL,-54.834,36.6491,regime/sleeve change
+2020-02-28,real-A-tbill,SPMO,SELL,-54.834,36.649,regime/sleeve change
 2020-02-28,real-A-tbill,TQQQ,SELL,-45.166,8.1331,regime/sleeve change
 2020-04-17,real-A-tbill,SPMO,BUY,99.95,37.708,regime/sleeve change
 2020-09-22,real-A-tbill,SPMO,SELL,-100.0,45.4115,regime/sleeve change
@@ -89,22 +89,22 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2021-05-13,real-A-tbill,TQQQ,SELL,-47.746,21.5423,regime/sleeve change
 2021-05-27,real-A-tbill,SPMO,BUY,99.95,52.1157,regime/sleeve change
 2021-06-11,real-A-tbill,SPMO,SELL,-50.025,52.9645,regime/sleeve change
-2021-06-11,real-A-tbill,TQQQ,BUY,49.975,25.7795,regime/sleeve change
+2021-06-11,real-A-tbill,TQQQ,BUY,49.975,25.7794,regime/sleeve change
 2021-09-02,real-A-tbill,SPMO,BUY,5.231,60.1634,drift > band
-2021-09-02,real-A-tbill,TQQQ,SELL,-5.236,36.1298,drift > band
+2021-09-02,real-A-tbill,TQQQ,SELL,-5.236,36.1297,drift > band
 2021-09-23,real-A-tbill,SPMO,SELL,-52.029,59.6535,regime/sleeve change
 2021-09-23,real-A-tbill,TQQQ,SELL,-47.971,33.0292,regime/sleeve change
 2021-10-21,real-A-tbill,SPMO,BUY,99.95,60.305,regime/sleeve change
 2021-11-04,real-A-tbill,SPMO,SELL,-50.025,61.4286,regime/sleeve change
 2021-11-04,real-A-tbill,TQQQ,BUY,49.975,39.3349,regime/sleeve change
-2022-01-10,real-A-tbill,SPMO,SELL,-53.877,60.0092,regime/sleeve change
+2022-01-10,real-A-tbill,SPMO,SELL,-53.877,60.0093,regime/sleeve change
 2022-01-10,real-A-tbill,TQQQ,SELL,-46.123,32.896,regime/sleeve change
 2022-03-25,real-A-tbill,SPMO,BUY,99.95,58.2514,regime/sleeve change
 2022-04-13,real-A-tbill,SPMO,SELL,-100.0,56.8764,regime/sleeve change
 2022-07-22,real-A-tbill,SPMO,BUY,99.95,51.1741,regime/sleeve change
 2022-09-02,real-A-tbill,SPMO,SELL,-100.0,52.203,regime/sleeve change
-2022-10-14,real-A-tbill,SQQQ,BUY,49.988,1124.4281,regime/sleeve change
-2022-10-18,real-A-tbill,SQQQ,SELL,-48.115,1043.0358,regime/sleeve change
+2022-10-14,real-A-tbill,SQQQ,BUY,49.988,1124.428,regime/sleeve change
+2022-10-18,real-A-tbill,SQQQ,SELL,-48.115,1043.0357,regime/sleeve change
 2022-11-15,real-A-tbill,SPMO,BUY,99.95,55.3649,regime/sleeve change
 2022-12-20,real-A-tbill,SPMO,SELL,-100.0,53.6795,regime/sleeve change
 2023-01-17,real-A-tbill,SPMO,BUY,99.95,54.6422,regime/sleeve change
@@ -116,7 +116,7 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2023-05-02,real-A-tbill,SPMO,SELL,-50.025,54.2685,regime/sleeve change
 2023-05-02,real-A-tbill,TQQQ,BUY,49.975,13.5298,regime/sleeve change
 2023-05-30,real-A-tbill,SPMO,BUY,7.532,51.681,drift > band
-2023-05-30,real-A-tbill,TQQQ,SELL,-7.54,17.458,drift > band
+2023-05-30,real-A-tbill,TQQQ,SELL,-7.54,17.4579,drift > band
 2023-08-14,real-A-tbill,SPMO,SELL,-50.735,57.0963,regime/sleeve change
 2023-08-14,real-A-tbill,TQQQ,SELL,-49.265,18.7286,regime/sleeve change
 2023-09-01,real-A-tbill,SPMO,BUY,99.95,57.1256,regime/sleeve change
@@ -144,7 +144,7 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2025-01-15,real-A-tbill,SPMO,SELL,-49.035,95.6926,regime/sleeve change
 2025-01-15,real-A-tbill,TQQQ,SELL,-50.965,39.098,regime/sleeve change
 2025-02-10,real-A-tbill,SPMO,BUY,99.95,101.028,regime/sleeve change
-2025-02-25,real-A-tbill,SPMO,SELL,-50.025,97.7933,regime/sleeve change
+2025-02-25,real-A-tbill,SPMO,SELL,-50.025,97.7932,regime/sleeve change
 2025-02-25,real-A-tbill,TQQQ,BUY,49.975,39.6009,regime/sleeve change
 2025-02-27,real-A-tbill,SPMO,SELL,-50.576,99.312,regime/sleeve change
 2025-02-27,real-A-tbill,TQQQ,SELL,-49.424,39.3002,regime/sleeve change
@@ -218,7 +218,7 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2018-05-09,real-B-tbill,SPMO,BUY,99.95,33.2218,regime/sleeve change
 2018-05-23,real-B-tbill,SPMO,SELL,-50.025,33.6766,regime/sleeve change
 2018-05-23,real-B-tbill,TQQQ,BUY,49.975,6.2761,regime/sleeve change
-2018-08-28,real-B-tbill,SPMO,BUY,5.153,36.398,drift > band
+2018-08-28,real-B-tbill,SPMO,BUY,5.153,36.3979,drift > band
 2018-08-28,real-B-tbill,TQQQ,SELL,-5.158,8.3429,drift > band
 2018-10-10,real-B-tbill,SPMO,SELL,-52.416,35.915,regime/sleeve change
 2018-10-10,real-B-tbill,TQQQ,SELL,-47.584,7.4732,regime/sleeve change
@@ -239,14 +239,14 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2019-10-02,real-B-tbill,TQQQ,SELL,-48.271,7.0035,regime/sleeve change
 2019-10-16,real-B-tbill,SPMO,BUY,99.95,37.1257,regime/sleeve change
 2019-10-30,real-B-tbill,SPMO,SELL,-50.025,37.3433,regime/sleeve change
-2019-10-30,real-B-tbill,TQQQ,BUY,49.975,8.1574,regime/sleeve change
+2019-10-30,real-B-tbill,TQQQ,BUY,49.975,8.1575,regime/sleeve change
 2019-12-27,real-B-tbill,SPMO,BUY,5.306,39.1431,drift > band
 2019-12-27,real-B-tbill,TQQQ,SELL,-5.312,10.5821,drift > band
 2020-02-20,real-B-tbill,SPMO,BUY,5.265,41.7516,drift > band
 2020-02-20,real-B-tbill,TQQQ,SELL,-5.27,13.9454,drift > band
 2020-02-26,real-B-tbill,SPMO,SELL,-5.355,39.3971,drift > band
 2020-02-26,real-B-tbill,TQQQ,BUY,5.35,10.6142,drift > band
-2020-02-28,real-B-tbill,SPMO,SELL,-54.834,36.6491,regime/sleeve change
+2020-02-28,real-B-tbill,SPMO,SELL,-54.834,36.649,regime/sleeve change
 2020-02-28,real-B-tbill,TQQQ,SELL,-45.166,8.1331,regime/sleeve change
 2020-04-17,real-B-tbill,SPMO,BUY,99.95,37.708,regime/sleeve change
 2020-09-22,real-B-tbill,SPMO,SELL,-100.0,45.4115,regime/sleeve change
@@ -261,22 +261,22 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2021-05-13,real-B-tbill,TQQQ,SELL,-47.746,21.5423,regime/sleeve change
 2021-05-27,real-B-tbill,SPMO,BUY,99.95,52.1157,regime/sleeve change
 2021-06-11,real-B-tbill,SPMO,SELL,-50.025,52.9645,regime/sleeve change
-2021-06-11,real-B-tbill,TQQQ,BUY,49.975,25.7795,regime/sleeve change
+2021-06-11,real-B-tbill,TQQQ,BUY,49.975,25.7794,regime/sleeve change
 2021-09-02,real-B-tbill,SPMO,BUY,5.231,60.1634,drift > band
-2021-09-02,real-B-tbill,TQQQ,SELL,-5.236,36.1298,drift > band
+2021-09-02,real-B-tbill,TQQQ,SELL,-5.236,36.1297,drift > band
 2021-09-23,real-B-tbill,SPMO,SELL,-52.029,59.6535,regime/sleeve change
 2021-09-23,real-B-tbill,TQQQ,SELL,-47.971,33.0292,regime/sleeve change
 2021-10-21,real-B-tbill,SPMO,BUY,99.95,60.305,regime/sleeve change
 2021-11-04,real-B-tbill,SPMO,SELL,-50.025,61.4286,regime/sleeve change
 2021-11-04,real-B-tbill,TQQQ,BUY,49.975,39.3349,regime/sleeve change
-2022-01-10,real-B-tbill,SPMO,SELL,-53.877,60.0092,regime/sleeve change
+2022-01-10,real-B-tbill,SPMO,SELL,-53.877,60.0093,regime/sleeve change
 2022-01-10,real-B-tbill,TQQQ,SELL,-46.123,32.896,regime/sleeve change
 2022-03-25,real-B-tbill,SPMO,BUY,99.95,58.2514,regime/sleeve change
 2022-04-13,real-B-tbill,SPMO,SELL,-100.0,56.8764,regime/sleeve change
 2022-07-22,real-B-tbill,SPMO,BUY,99.95,51.1741,regime/sleeve change
 2022-09-02,real-B-tbill,SPMO,SELL,-100.0,52.203,regime/sleeve change
-2022-10-14,real-B-tbill,SQQQ,BUY,49.988,1124.4281,regime/sleeve change
-2022-10-18,real-B-tbill,SQQQ,SELL,-48.115,1043.0358,regime/sleeve change
+2022-10-14,real-B-tbill,SQQQ,BUY,49.988,1124.428,regime/sleeve change
+2022-10-18,real-B-tbill,SQQQ,SELL,-48.115,1043.0357,regime/sleeve change
 2022-11-15,real-B-tbill,SPMO,BUY,99.95,55.3649,regime/sleeve change
 2022-12-20,real-B-tbill,SPMO,SELL,-100.0,53.6795,regime/sleeve change
 2023-01-17,real-B-tbill,SPMO,BUY,99.95,54.6422,regime/sleeve change
@@ -288,7 +288,7 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2023-05-02,real-B-tbill,SPMO,SELL,-50.025,54.2685,regime/sleeve change
 2023-05-02,real-B-tbill,TQQQ,BUY,49.975,13.5298,regime/sleeve change
 2023-05-30,real-B-tbill,SPMO,BUY,7.532,51.681,drift > band
-2023-05-30,real-B-tbill,TQQQ,SELL,-7.54,17.458,drift > band
+2023-05-30,real-B-tbill,TQQQ,SELL,-7.54,17.4579,drift > band
 2023-08-14,real-B-tbill,SPMO,SELL,-50.735,57.0963,regime/sleeve change
 2023-08-14,real-B-tbill,TQQQ,SELL,-49.265,18.7286,regime/sleeve change
 2023-09-01,real-B-tbill,SPMO,BUY,99.95,57.1256,regime/sleeve change
@@ -316,7 +316,7 @@ date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
 2025-01-15,real-B-tbill,SPMO,SELL,-49.035,95.6926,regime/sleeve change
 2025-01-15,real-B-tbill,TQQQ,SELL,-50.965,39.098,regime/sleeve change
 2025-02-10,real-B-tbill,SPMO,BUY,99.95,101.028,regime/sleeve change
-2025-02-25,real-B-tbill,SPMO,SELL,-50.025,97.7933,regime/sleeve change
+2025-02-25,real-B-tbill,SPMO,SELL,-50.025,97.7932,regime/sleeve change
 2025-02-25,real-B-tbill,TQQQ,BUY,49.975,39.6009,regime/sleeve change
 2025-02-27,real-B-tbill,SPMO,SELL,-50.576,99.312,regime/sleeve change
 2025-02-27,real-B-tbill,TQQQ,SELL,-49.424,39.3002,regime/sleeve change

@@ -1,0 +1,688 @@
+date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
+2000-01-03,v2-qqq_ext,CORE,BUY,64.968,115.9903,initial
+2000-01-03,v2-qqq_ext,LEV,BUY,34.982,480.1048,initial
+2000-01-05,v2-qqq_ext,CORE,BUY,9.723,109.4866,drift > band
+2000-01-05,v2-qqq_ext,LEV,SELL,-9.732,356.0853,drift > band
+2000-01-11,v2-qqq_ext,CORE,BUY,5.702,114.0832,drift > band
+2000-01-11,v2-qqq_ext,LEV,SELL,-5.708,387.5742,drift > band
+2000-01-18,v2-qqq_ext,CORE,BUY,4.876,113.7164,drift > band
+2000-01-18,v2-qqq_ext,LEV,SELL,-4.881,382.7133,drift > band
+2000-02-11,v2-qqq_ext,CORE,SELL,-7.228,110.9781,drift > band
+2000-02-11,v2-qqq_ext,LEV,BUY,7.22,492.4617,drift > band
+2000-04-06,v2-qqq_ext,CORE,BUY,17.51,117.8539,scheduled
+2000-04-06,v2-qqq_ext,LEV,SELL,-17.528,444.5816,scheduled
+2000-05-26,v2-qqq_ext,CORE,SELL,-100.0,108.8824,scheduled
+2000-06-12,v2-qqq_ext,CORE,BUY,99.95,115.2801,scheduled
+2000-06-26,v2-qqq_ext,CORE,SELL,-15.013,114.2984,scheduled
+2000-06-26,v2-qqq_ext,LEV,BUY,14.998,236.8415,scheduled
+2000-06-28,v2-qqq_ext,CORE,SELL,-5.092,114.495,drift > band
+2000-06-28,v2-qqq_ext,LEV,BUY,5.087,235.6208,drift > band
+2000-07-28,v2-qqq_ext,CORE,SELL,-6.115,114.5687,drift > band
+2000-07-28,v2-qqq_ext,LEV,BUY,6.109,219.6339,drift > band
+2000-08-01,v2-qqq_ext,CORE,BUY,23.548,112.9225,scheduled
+2000-08-01,v2-qqq_ext,LEV,SELL,-23.571,200.2911,scheduled
+2000-08-22,v2-qqq_ext,CORE,SELL,-25.019,118.377,scheduled
+2000-08-22,v2-qqq_ext,LEV,BUY,24.994,238.8414,scheduled
+2000-08-28,v2-qqq_ext,CORE,SELL,-8.836,118.9175,drift > band
+2000-08-28,v2-qqq_ext,LEV,BUY,8.827,255.1346,drift > band
+2000-09-13,v2-qqq_ext,CORE,BUY,29.389,116.3623,scheduled
+2000-09-13,v2-qqq_ext,LEV,SELL,-29.418,193.2439,scheduled
+2000-09-28,v2-qqq_ext,CORE,SELL,-100.0,112.8614,scheduled
+2001-12-10,v2-qqq_ext,CORE,BUY,99.95,92.4472,scheduled
+2002-01-08,v2-qqq_ext,CORE,SELL,-25.019,93.5179,scheduled
+2002-01-08,v2-qqq_ext,LEV,BUY,24.994,4.6277,scheduled
+2002-01-15,v2-qqq_ext,CORE,SELL,-6.169,91.7243,drift > band
+2002-01-15,v2-qqq_ext,LEV,BUY,6.163,4.2613,drift > band
+2002-01-22,v2-qqq_ext,CORE,BUY,28.295,91.0837,scheduled
+2002-01-22,v2-qqq_ext,LEV,SELL,-28.324,3.9016,scheduled
+2002-01-24,v2-qqq_ext,CORE,SELL,-100.0,90.9956,scheduled
+2003-01-14,v2-qqq_ext,CORE,BUY,99.95,75.3969,scheduled
+2003-01-23,v2-qqq_ext,CORE,SELL,-100.0,72.1919,scheduled
+2003-03-18,v2-qqq_ext,CORE,BUY,99.95,70.8905,scheduled
+2003-04-01,v2-qqq_ext,CORE,SELL,-25.019,69.6245,scheduled
+2003-04-01,v2-qqq_ext,LEV,BUY,24.994,0.5868,scheduled
+2003-04-14,v2-qqq_ext,CORE,SELL,-5.263,71.4376,drift > band
+2003-04-14,v2-qqq_ext,LEV,BUY,5.258,0.5937,drift > band
+2003-04-24,v2-qqq_ext,CORE,SELL,-6.789,74.7535,drift > band
+2003-04-24,v2-qqq_ext,LEV,BUY,6.782,0.721,drift > band
+2003-04-29,v2-qqq_ext,CORE,BUY,5.51,75.2517,drift > band
+2003-04-29,v2-qqq_ext,LEV,SELL,-5.516,0.7415,drift > band
+2003-05-01,v2-qqq_ext,CORE,SELL,-5.459,75.072,drift > band
+2003-05-01,v2-qqq_ext,LEV,BUY,5.454,0.725,drift > band
+2003-05-20,v2-qqq_ext,CORE,BUY,5.311,75.8071,drift > band
+2003-05-20,v2-qqq_ext,LEV,SELL,-5.317,0.7417,drift > band
+2003-05-22,v2-qqq_ext,CORE,SELL,-5.041,75.9132,drift > band
+2003-05-22,v2-qqq_ext,LEV,BUY,5.036,0.7415,drift > band
+2003-05-28,v2-qqq_ext,CORE,BUY,7.722,78.2817,drift > band
+2003-05-28,v2-qqq_ext,LEV,SELL,-7.73,0.8557,drift > band
+2003-06-25,v2-qqq_ext,CORE,SELL,-9.832,80.7612,drift > band
+2003-06-25,v2-qqq_ext,LEV,BUY,9.822,0.8895,drift > band
+2003-06-27,v2-qqq_ext,CORE,BUY,6.335,80.9414,drift > band
+2003-06-27,v2-qqq_ext,LEV,SELL,-6.342,0.941,drift > band
+2003-07-08,v2-qqq_ext,CORE,BUY,7.958,82.3758,drift > band
+2003-07-08,v2-qqq_ext,LEV,SELL,-7.966,1.082,drift > band
+2003-08-05,v2-qqq_ext,CORE,SELL,-10.586,80.6628,drift > band
+2003-08-05,v2-qqq_ext,LEV,BUY,10.575,1.0328,drift > band
+2003-08-08,v2-qqq_ext,CORE,BUY,42.501,80.589,scheduled
+2003-08-08,v2-qqq_ext,LEV,SELL,-42.544,0.9338,scheduled
+2003-08-22,v2-qqq_ext,CORE,SELL,-45.025,83.4004,scheduled
+2003-08-22,v2-qqq_ext,LEV,BUY,44.98,1.2119,scheduled
+2003-09-11,v2-qqq_ext,CORE,SELL,-5.172,83.6873,drift > band
+2003-09-11,v2-qqq_ext,LEV,BUY,5.167,1.2077,drift > band
+2003-09-23,v2-qqq_ext,CORE,BUY,6.179,84.4118,drift > band
+2003-09-23,v2-qqq_ext,LEV,SELL,-6.185,1.2772,drift > band
+2003-09-25,v2-qqq_ext,CORE,BUY,8.836,83.4409,drift > band
+2003-09-25,v2-qqq_ext,LEV,SELL,-8.845,1.2047,drift > band
+2003-10-06,v2-qqq_ext,CORE,BUY,6.194,85.144,drift > band
+2003-10-06,v2-qqq_ext,LEV,SELL,-6.2,1.2952,drift > band
+2003-10-23,v2-qqq_ext,CORE,SELL,-10.263,84.6586,drift > band
+2003-10-23,v2-qqq_ext,LEV,BUY,10.253,1.2721,drift > band
+2003-10-24,v2-qqq_ext,CORE,SELL,-5.761,84.6093,drift > band
+2003-10-24,v2-qqq_ext,LEV,BUY,5.755,1.2318,drift > band
+2003-11-21,v2-qqq_ext,CORE,BUY,44.949,85.7695,scheduled
+2003-11-21,v2-qqq_ext,LEV,SELL,-44.994,1.2484,scheduled
+2003-12-08,v2-qqq_ext,CORE,SELL,-45.025,87.8264,scheduled
+2003-12-08,v2-qqq_ext,LEV,BUY,44.98,1.3466,scheduled
+2003-12-12,v2-qqq_ext,CORE,BUY,5.238,88.8385,drift > band
+2003-12-12,v2-qqq_ext,LEV,SELL,-5.243,1.3754,drift > band
+2003-12-17,v2-qqq_ext,CORE,SELL,-6.066,88.9125,drift > band
+2003-12-17,v2-qqq_ext,LEV,BUY,6.06,1.3167,drift > band
+2003-12-18,v2-qqq_ext,CORE,BUY,45.138,89.3157,scheduled
+2003-12-18,v2-qqq_ext,LEV,SELL,-45.183,1.3325,scheduled
+2004-01-05,v2-qqq_ext,CORE,SELL,-50.025,92.3336,scheduled
+2004-01-05,v2-qqq_ext,LEV,BUY,49.975,1.5246,scheduled
+2004-02-26,v2-qqq_ext,CORE,BUY,48.71,94.7475,scheduled
+2004-02-26,v2-qqq_ext,LEV,SELL,-48.759,1.4887,scheduled
+2004-04-07,v2-qqq_ext,CORE,SELL,-45.025,95.3617,scheduled
+2004-04-07,v2-qqq_ext,LEV,BUY,44.98,1.5265,scheduled
+2004-04-14,v2-qqq_ext,CORE,SELL,-5.699,93.4205,drift > band
+2004-04-14,v2-qqq_ext,LEV,BUY,5.693,1.4539,drift > band
+2004-04-15,v2-qqq_ext,CORE,BUY,5.506,94.1173,drift > band
+2004-04-15,v2-qqq_ext,LEV,SELL,-5.512,1.4949,drift > band
+2004-04-20,v2-qqq_ext,CORE,SELL,-5.467,94.64,drift > band
+2004-04-20,v2-qqq_ext,LEV,BUY,5.462,1.4752,drift > band
+2004-04-23,v2-qqq_ext,CORE,BUY,10.771,94.922,drift > band
+2004-04-23,v2-qqq_ext,LEV,SELL,-10.782,1.5264,drift > band
+2004-04-27,v2-qqq_ext,CORE,SELL,-5.228,94.7644,drift > band
+2004-04-27,v2-qqq_ext,LEV,BUY,5.223,1.5096,drift > band
+2004-05-04,v2-qqq_ext,CORE,BUY,41.722,93.1218,scheduled
+2004-05-04,v2-qqq_ext,LEV,SELL,-41.764,1.3003,scheduled
+2004-05-28,v2-qqq_ext,CORE,SELL,-50.025,93.52,scheduled
+2004-05-28,v2-qqq_ext,LEV,BUY,49.975,1.4257,scheduled
+2004-07-13,v2-qqq_ext,CORE,BUY,48.247,93.187,scheduled
+2004-07-13,v2-qqq_ext,LEV,SELL,-48.296,1.327,scheduled
+2004-07-26,v2-qqq_ext,CORE,SELL,-100.0,90.9139,scheduled
+2004-10-06,v2-qqq_ext,CORE,BUY,99.95,95.1216,scheduled
+2004-10-21,v2-qqq_ext,CORE,SELL,-50.025,92.63,scheduled
+2004-10-21,v2-qqq_ext,LEV,BUY,49.975,1.3368,scheduled
+2004-12-03,v2-qqq_ext,CORE,BUY,5.734,100.0491,drift > band
+2004-12-03,v2-qqq_ext,LEV,SELL,-5.74,1.8182,drift > band
+2005-01-07,v2-qqq_ext,CORE,BUY,46.989,100.2353,scheduled
+2005-01-07,v2-qqq_ext,LEV,SELL,-47.036,1.6177,scheduled
+2005-04-19,v2-qqq_ext,CORE,SELL,-100.0,97.3556,scheduled
+2005-05-23,v2-qqq_ext,CORE,BUY,99.95,100.832,scheduled
+2005-06-07,v2-qqq_ext,CORE,SELL,-50.025,101.8301,scheduled
+2005-06-07,v2-qqq_ext,LEV,BUY,49.975,1.4875,scheduled
+2005-09-22,v2-qqq_ext,CORE,BUY,49.449,103.1539,scheduled
+2005-09-22,v2-qqq_ext,LEV,SELL,-49.498,1.4769,scheduled
+2005-10-27,v2-qqq_ext,CORE,SELL,-50.025,101.6614,scheduled
+2005-10-27,v2-qqq_ext,LEV,BUY,49.975,1.4961,scheduled
+2006-01-12,v2-qqq_ext,CORE,BUY,5.345,110.6713,drift > band
+2006-01-12,v2-qqq_ext,LEV,SELL,-5.35,2.0188,drift > band
+2006-01-25,v2-qqq_ext,CORE,BUY,47.494,108.9222,scheduled
+2006-01-25,v2-qqq_ext,LEV,SELL,-47.541,1.8007,scheduled
+2006-04-03,v2-qqq_ext,CORE,SELL,-50.025,111.9636,scheduled
+2006-04-03,v2-qqq_ext,LEV,BUY,49.975,1.8188,scheduled
+2006-05-04,v2-qqq_ext,CORE,BUY,48.336,112.833,scheduled
+2006-05-04,v2-qqq_ext,LEV,SELL,-48.385,1.7182,scheduled
+2006-05-22,v2-qqq_ext,CORE,SELL,-100.0,108.7012,scheduled
+2006-09-28,v2-qqq_ext,CORE,BUY,99.95,116.1402,scheduled
+2006-10-12,v2-qqq_ext,CORE,SELL,-50.025,117.6251,scheduled
+2006-10-12,v2-qqq_ext,LEV,BUY,49.975,1.6044,scheduled
+2006-12-28,v2-qqq_ext,CORE,BUY,50.382,124.3582,scheduled
+2006-12-28,v2-qqq_ext,LEV,SELL,-50.432,1.7258,scheduled
+2007-01-16,v2-qqq_ext,CORE,SELL,-50.025,124.9345,scheduled
+2007-01-16,v2-qqq_ext,LEV,BUY,49.975,1.9841,scheduled
+2007-01-30,v2-qqq_ext,CORE,BUY,47.084,124.3058,scheduled
+2007-01-30,v2-qqq_ext,LEV,SELL,-47.131,1.7599,scheduled
+2007-02-20,v2-qqq_ext,CORE,SELL,-50.025,127.1089,scheduled
+2007-02-20,v2-qqq_ext,LEV,BUY,49.975,1.8632,scheduled
+2007-02-28,v2-qqq_ext,CORE,BUY,48.093,122.5942,scheduled
+2007-02-28,v2-qqq_ext,LEV,SELL,-48.141,1.6682,scheduled
+2007-03-26,v2-qqq_ext,CORE,SELL,-45.025,125.807,scheduled
+2007-03-26,v2-qqq_ext,LEV,BUY,44.98,1.7657,scheduled
+2007-03-28,v2-qqq_ext,CORE,SELL,-5.368,124.6147,drift > band
+2007-03-28,v2-qqq_ext,LEV,BUY,5.363,1.7233,drift > band
+2007-04-02,v2-qqq_ext,CORE,BUY,49.683,124.6322,scheduled
+2007-04-02,v2-qqq_ext,LEV,SELL,-49.733,1.7052,scheduled
+2007-04-17,v2-qqq_ext,CORE,SELL,-50.025,128.8492,scheduled
+2007-04-17,v2-qqq_ext,LEV,BUY,49.975,1.8739,scheduled
+2007-04-25,v2-qqq_ext,CORE,BUY,50.736,130.3922,scheduled
+2007-04-25,v2-qqq_ext,LEV,SELL,-50.787,1.957,scheduled
+2007-05-09,v2-qqq_ext,CORE,SELL,-50.025,132.0667,scheduled
+2007-05-09,v2-qqq_ext,LEV,BUY,49.975,2.0285,scheduled
+2007-06-08,v2-qqq_ext,CORE,BUY,49.529,131.1374,scheduled
+2007-06-08,v2-qqq_ext,LEV,SELL,-49.578,1.9805,scheduled
+2007-06-22,v2-qqq_ext,CORE,SELL,-50.025,133.4108,scheduled
+2007-06-22,v2-qqq_ext,LEV,BUY,49.975,2.1475,scheduled
+2007-06-26,v2-qqq_ext,CORE,BUY,49.616,132.2573,scheduled
+2007-06-26,v2-qqq_ext,LEV,SELL,-49.666,2.1006,scheduled
+2007-07-16,v2-qqq_ext,CORE,SELL,-50.025,136.4661,scheduled
+2007-07-16,v2-qqq_ext,LEV,BUY,49.975,2.4445,scheduled
+2007-07-25,v2-qqq_ext,CORE,BUY,49.867,133.851,scheduled
+2007-07-25,v2-qqq_ext,LEV,SELL,-49.917,2.3897,scheduled
+2007-09-21,v2-qqq_ext,CORE,SELL,-45.025,135.0964,scheduled
+2007-09-21,v2-qqq_ext,LEV,BUY,44.98,2.4042,scheduled
+2007-10-23,v2-qqq_ext,CORE,BUY,49.576,133.9905,scheduled
+2007-10-23,v2-qqq_ext,LEV,SELL,-49.625,2.871,scheduled
+2007-12-11,v2-qqq_ext,CORE,SELL,-35.023,134.5921,scheduled
+2007-12-11,v2-qqq_ext,LEV,BUY,34.988,2.6107,scheduled
+2007-12-13,v2-qqq_ext,CORE,SELL,-11.174,131.2127,drift > band
+2007-12-13,v2-qqq_ext,LEV,BUY,11.163,2.4167,drift > band
+2007-12-14,v2-qqq_ext,CORE,BUY,44.665,130.8677,scheduled
+2007-12-14,v2-qqq_ext,LEV,SELL,-44.71,2.3822,scheduled
+2007-12-31,v2-qqq_ext,CORE,SELL,-45.025,130.8241,scheduled
+2007-12-31,v2-qqq_ext,LEV,BUY,44.98,2.4386,scheduled
+2008-01-04,v2-qqq_ext,CORE,BUY,42.958,127.4801,scheduled
+2008-01-04,v2-qqq_ext,LEV,SELL,-43.001,2.1911,scheduled
+2008-01-18,v2-qqq_ext,CORE,SELL,-100.0,119.8317,scheduled
+2008-05-06,v2-qqq_ext,CORE,BUY,99.95,125.144,scheduled
+2008-05-20,v2-qqq_ext,CORE,SELL,-50.025,127.1549,scheduled
+2008-05-20,v2-qqq_ext,LEV,BUY,49.975,1.9606,scheduled
+2008-05-29,v2-qqq_ext,CORE,BUY,5.172,124.3485,drift > band
+2008-05-29,v2-qqq_ext,LEV,SELL,-5.177,1.9308,drift > band
+2008-06-04,v2-qqq_ext,CORE,SELL,-5.241,123.0704,drift > band
+2008-06-04,v2-qqq_ext,LEV,BUY,5.236,1.8926,drift > band
+2008-06-09,v2-qqq_ext,CORE,BUY,5.263,122.3196,drift > band
+2008-06-09,v2-qqq_ext,LEV,SELL,-5.268,1.9011,drift > band
+2008-06-11,v2-qqq_ext,CORE,SELL,-5.903,121.5242,drift > band
+2008-06-11,v2-qqq_ext,LEV,BUY,5.897,1.8212,drift > band
+2008-06-17,v2-qqq_ext,CORE,BUY,5.481,122.5074,drift > band
+2008-06-17,v2-qqq_ext,LEV,SELL,-5.486,1.8718,drift > band
+2008-06-25,v2-qqq_ext,CORE,BUY,42.758,118.3146,scheduled
+2008-06-25,v2-qqq_ext,LEV,SELL,-42.801,1.6533,scheduled
+2008-07-01,v2-qqq_ext,CORE,SELL,-100.0,113.6438,scheduled
+2008-08-13,v2-qqq_ext,CORE,BUY,99.95,115.6828,scheduled
+2008-09-08,v2-qqq_ext,CORE,SELL,-100.0,115.0091,scheduled
+2009-05-05,v2-qqq_ext,CORE,BUY,99.95,83.0781,scheduled
+2009-05-21,v2-qqq_ext,CORE,SELL,-45.025,82.0599,scheduled
+2009-05-21,v2-qqq_ext,LEV,BUY,44.98,0.3673,scheduled
+2009-05-27,v2-qqq_ext,CORE,BUY,5.783,83.8761,drift > band
+2009-05-27,v2-qqq_ext,LEV,SELL,-5.789,0.3875,drift > band
+2009-06-02,v2-qqq_ext,CORE,BUY,7.214,86.5912,drift > band
+2009-06-02,v2-qqq_ext,LEV,SELL,-7.221,0.4384,drift > band
+2009-06-12,v2-qqq_ext,CORE,SELL,-9.123,86.5913,drift > band
+2009-06-12,v2-qqq_ext,LEV,BUY,9.114,0.4557,drift > band
+2009-06-24,v2-qqq_ext,CORE,SELL,-6.876,83.1691,drift > band
+2009-06-24,v2-qqq_ext,LEV,BUY,6.869,0.4056,drift > band
+2009-06-25,v2-qqq_ext,CORE,BUY,5.241,82.7171,drift > band
+2009-06-25,v2-qqq_ext,LEV,SELL,-5.247,0.4074,drift > band
+2009-07-07,v2-qqq_ext,CORE,SELL,-4.961,82.754,drift > band
+2009-07-07,v2-qqq_ext,LEV,BUY,4.956,0.4082,drift > band
+2009-07-10,v2-qqq_ext,CORE,BUY,48.857,80.8998,scheduled
+2009-07-10,v2-qqq_ext,LEV,SELL,-48.906,0.382,scheduled
+2009-07-24,v2-qqq_ext,CORE,SELL,-45.025,89.6632,scheduled
+2009-07-24,v2-qqq_ext,LEV,BUY,44.98,0.5368,scheduled
+2009-08-12,v2-qqq_ext,CORE,SELL,-5.099,91.8403,drift > band
+2009-08-12,v2-qqq_ext,LEV,BUY,5.094,0.5477,drift > band
+2009-10-29,v2-qqq_ext,CORE,BUY,52.441,97.4959,scheduled
+2009-10-29,v2-qqq_ext,LEV,SELL,-52.493,0.6424,scheduled
+2009-11-12,v2-qqq_ext,CORE,SELL,-45.025,101.9541,scheduled
+2009-11-12,v2-qqq_ext,LEV,BUY,44.98,0.7498,scheduled
+2009-11-30,v2-qqq_ext,CORE,SELL,-5.856,101.4721,drift > band
+2009-11-30,v2-qqq_ext,LEV,BUY,5.85,0.7209,drift > band
+2010-01-25,v2-qqq_ext,CORE,BUY,51.21,102.6986,scheduled
+2010-01-25,v2-qqq_ext,LEV,SELL,-51.261,0.7674,scheduled
+2010-03-04,v2-qqq_ext,CORE,SELL,-50.025,104.786,scheduled
+2010-03-04,v2-qqq_ext,LEV,BUY,49.975,0.822,scheduled
+2010-04-16,v2-qqq_ext,CORE,BUY,4.833,113.0866,drift > band
+2010-04-16,v2-qqq_ext,LEV,SELL,-4.838,1.077,drift > band
+2010-04-28,v2-qqq_ext,CORE,BUY,49.735,111.393,scheduled
+2010-04-28,v2-qqq_ext,LEV,SELL,-49.784,1.0518,scheduled
+2010-07-02,v2-qqq_ext,CORE,SELL,-100.0,96.9373,scheduled
+2010-07-27,v2-qqq_ext,CORE,BUY,99.95,105.4549,scheduled
+2010-08-10,v2-qqq_ext,CORE,SELL,-50.025,105.3232,scheduled
+2010-08-10,v2-qqq_ext,LEV,BUY,49.975,0.8319,scheduled
+2010-08-16,v2-qqq_ext,CORE,BUY,47.276,101.1302,scheduled
+2010-08-16,v2-qqq_ext,LEV,SELL,-47.323,0.7176,scheduled
+2010-08-27,v2-qqq_ext,CORE,SELL,-100.0,99.5508,scheduled
+2010-09-13,v2-qqq_ext,CORE,BUY,99.95,105.8403,scheduled
+2010-09-27,v2-qqq_ext,CORE,SELL,-50.025,108.5619,scheduled
+2010-09-27,v2-qqq_ext,LEV,BUY,49.975,0.99,scheduled
+2010-11-29,v2-qqq_ext,CORE,BUY,53.342,112.0023,scheduled
+2010-11-29,v2-qqq_ext,LEV,SELL,-53.395,1.1702,scheduled
+2010-12-13,v2-qqq_ext,CORE,SELL,-50.025,118.1932,scheduled
+2010-12-13,v2-qqq_ext,LEV,BUY,49.975,1.305,scheduled
+2011-03-15,v2-qqq_ext,CORE,BUY,49.081,120.278,scheduled
+2011-03-15,v2-qqq_ext,LEV,SELL,-49.13,1.2826,scheduled
+2011-04-01,v2-qqq_ext,CORE,SELL,-50.025,127.3086,scheduled
+2011-04-01,v2-qqq_ext,LEV,BUY,49.975,1.5136,scheduled
+2011-04-13,v2-qqq_ext,CORE,BUY,48.965,126.0394,scheduled
+2011-04-13,v2-qqq_ext,LEV,SELL,-49.014,1.4406,scheduled
+2011-04-28,v2-qqq_ext,CORE,SELL,-50.025,129.2362,scheduled
+2011-04-28,v2-qqq_ext,LEV,BUY,49.975,1.6145,scheduled
+2011-05-26,v2-qqq_ext,CORE,BUY,47.349,125.9917,scheduled
+2011-05-26,v2-qqq_ext,LEV,SELL,-47.396,1.4181,scheduled
+2011-07-06,v2-qqq_ext,CORE,SELL,-50.025,128.0165,scheduled
+2011-07-06,v2-qqq_ext,LEV,BUY,49.975,1.526,scheduled
+2011-07-28,v2-qqq_ext,CORE,BUY,50.294,125.245,scheduled
+2011-07-28,v2-qqq_ext,LEV,SELL,-50.345,1.5137,scheduled
+2011-08-09,v2-qqq_ext,CORE,SELL,-100.0,109.3928,scheduled
+2011-09-21,v2-qqq_ext,CORE,BUY,99.95,115.8967,scheduled
+2011-10-03,v2-qqq_ext,CORE,SELL,-100.0,108.4357,scheduled
+2011-10-17,v2-qqq_ext,CORE,BUY,99.95,117.5932,scheduled
+2011-10-31,v2-qqq_ext,CORE,SELL,-35.023,122.5769,scheduled
+2011-10-31,v2-qqq_ext,LEV,BUY,34.988,1.4027,scheduled
+2011-11-02,v2-qqq_ext,CORE,BUY,33.849,119.367,scheduled
+2011-11-02,v2-qqq_ext,LEV,SELL,-33.883,1.3,scheduled
+2011-11-16,v2-qqq_ext,CORE,SELL,-35.023,120.3116,scheduled
+2011-11-16,v2-qqq_ext,LEV,BUY,34.988,1.3366,scheduled
+2011-11-22,v2-qqq_ext,CORE,BUY,31.683,115.0966,scheduled
+2011-11-22,v2-qqq_ext,LEV,SELL,-31.714,1.1029,scheduled
+2011-11-25,v2-qqq_ext,CORE,SELL,-100.0,112.1854,scheduled
+2012-01-06,v2-qqq_ext,CORE,BUY,99.95,124.3632,scheduled
+2012-01-23,v2-qqq_ext,CORE,SELL,-50.025,127.5741,scheduled
+2012-01-23,v2-qqq_ext,LEV,BUY,49.975,1.4656,scheduled
+2012-03-12,v2-qqq_ext,CORE,BUY,4.986,133.4334,drift > band
+2012-03-12,v2-qqq_ext,LEV,SELL,-4.991,1.8726,drift > band
+2012-05-09,v2-qqq_ext,CORE,BUY,48.623,131.6311,scheduled
+2012-05-09,v2-qqq_ext,LEV,SELL,-48.672,1.7517,scheduled
+2012-07-05,v2-qqq_ext,CORE,SELL,-45.025,134.0759,scheduled
+2012-07-05,v2-qqq_ext,LEV,BUY,44.98,1.8155,scheduled
+2012-07-12,v2-qqq_ext,CORE,SELL,-7.075,130.6285,drift > band
+2012-07-12,v2-qqq_ext,LEV,BUY,7.067,1.6262,drift > band
+2012-07-16,v2-qqq_ext,CORE,BUY,5.452,132.646,drift > band
+2012-07-16,v2-qqq_ext,LEV,SELL,-5.457,1.6816,drift > band
+2012-07-25,v2-qqq_ext,CORE,SELL,-5.751,131.4414,drift > band
+2012-07-25,v2-qqq_ext,LEV,BUY,5.745,1.6167,drift > band
+2012-07-30,v2-qqq_ext,CORE,BUY,7.162,135.6625,drift > band
+2012-07-30,v2-qqq_ext,LEV,SELL,-7.169,1.8197,drift > band
+2012-07-31,v2-qqq_ext,CORE,SELL,-5.124,135.6331,drift > band
+2012-07-31,v2-qqq_ext,LEV,BUY,5.119,1.8104,drift > band
+2012-10-12,v2-qqq_ext,CORE,BUY,50.905,141.2506,scheduled
+2012-10-12,v2-qqq_ext,LEV,SELL,-50.956,1.9589,scheduled
+2012-11-16,v2-qqq_ext,CORE,SELL,-100.0,133.807,scheduled
+2012-12-03,v2-qqq_ext,CORE,BUY,99.95,140.6008,scheduled
+2012-12-21,v2-qqq_ext,CORE,SELL,-50.025,140.9733,scheduled
+2012-12-21,v2-qqq_ext,LEV,BUY,49.975,1.8039,scheduled
+2012-12-27,v2-qqq_ext,CORE,BUY,49.647,140.5965,scheduled
+2012-12-27,v2-qqq_ext,LEV,SELL,-49.697,1.7774,scheduled
+2013-01-11,v2-qqq_ext,CORE,SELL,-50.025,145.8023,scheduled
+2013-01-11,v2-qqq_ext,LEV,BUY,49.975,1.9891,scheduled
+2013-02-26,v2-qqq_ext,CORE,BUY,48.5,148.4597,scheduled
+2013-02-26,v2-qqq_ext,LEV,SELL,-48.548,1.9111,scheduled
+2013-03-12,v2-qqq_ext,CORE,SELL,-50.025,154.6076,scheduled
+2013-03-12,v2-qqq_ext,LEV,BUY,49.975,2.1197,scheduled
+2013-04-16,v2-qqq_ext,CORE,BUY,50.013,155.6636,scheduled
+2013-04-16,v2-qqq_ext,LEV,SELL,-50.063,2.1396,scheduled
+2013-04-30,v2-qqq_ext,CORE,SELL,-50.025,158.6318,scheduled
+2013-04-30,v2-qqq_ext,LEV,BUY,49.975,2.2585,scheduled
+2013-06-21,v2-qqq_ext,CORE,BUY,50.28,159.8417,scheduled
+2013-06-21,v2-qqq_ext,LEV,SELL,-50.33,2.306,scheduled
+2013-07-10,v2-qqq_ext,CORE,SELL,-50.025,165.1783,scheduled
+2013-07-10,v2-qqq_ext,LEV,BUY,49.975,2.5276,scheduled
+2013-09-27,v2-qqq_ext,CORE,BUY,4.885,169.8773,drift > band
+2013-09-27,v2-qqq_ext,LEV,SELL,-4.89,3.1627,drift > band
+2013-10-08,v2-qqq_ext,CORE,BUY,50.16,168.4284,scheduled
+2013-10-08,v2-qqq_ext,LEV,SELL,-50.21,3.1622,scheduled
+2013-10-22,v2-qqq_ext,CORE,SELL,-50.025,175.9846,scheduled
+2013-10-22,v2-qqq_ext,LEV,BUY,49.975,3.6405,scheduled
+2014-01-27,v2-qqq_ext,CORE,BUY,52.776,181.1382,scheduled
+2014-01-27,v2-qqq_ext,LEV,SELL,-52.829,4.1966,scheduled
+2014-02-12,v2-qqq_ext,CORE,SELL,-50.025,184.3652,scheduled
+2014-02-12,v2-qqq_ext,LEV,BUY,49.975,4.5039,scheduled
+2014-03-27,v2-qqq_ext,CORE,BUY,48.376,187.719,scheduled
+2014-03-27,v2-qqq_ext,LEV,SELL,-48.424,4.3056,scheduled
+2014-05-21,v2-qqq_ext,CORE,SELL,-50.025,191.1126,scheduled
+2014-05-21,v2-qqq_ext,LEV,BUY,49.975,4.3773,scheduled
+2014-07-21,v2-qqq_ext,CORE,BUY,5.065,201.2169,drift > band
+2014-07-21,v2-qqq_ext,LEV,SELL,-5.07,5.6483,drift > band
+2014-08-01,v2-qqq_ext,CORE,BUY,49.617,196.592,scheduled
+2014-08-01,v2-qqq_ext,LEV,SELL,-49.667,5.4455,scheduled
+2014-08-15,v2-qqq_ext,CORE,SELL,-50.025,200.5839,scheduled
+2014-08-15,v2-qqq_ext,LEV,BUY,49.975,5.9097,scheduled
+2014-10-10,v2-qqq_ext,CORE,BUY,49.339,197.6442,scheduled
+2014-10-10,v2-qqq_ext,LEV,SELL,-49.388,5.6823,scheduled
+2014-10-29,v2-qqq_ext,CORE,SELL,-40.024,203.6551,scheduled
+2014-10-29,v2-qqq_ext,LEV,BUY,39.984,6.2852,scheduled
+2014-11-07,v2-qqq_ext,CORE,SELL,-9.133,208.3938,drift > band
+2014-11-07,v2-qqq_ext,LEV,BUY,9.124,6.6683,drift > band
+2014-12-15,v2-qqq_ext,CORE,BUY,50.977,207.1732,scheduled
+2014-12-15,v2-qqq_ext,LEV,SELL,-51.028,6.9076,scheduled
+2014-12-30,v2-qqq_ext,CORE,SELL,-50.025,214.7421,scheduled
+2014-12-30,v2-qqq_ext,LEV,BUY,49.975,7.2672,scheduled
+2015-01-08,v2-qqq_ext,CORE,BUY,48.584,210.4103,scheduled
+2015-01-08,v2-qqq_ext,LEV,SELL,-48.632,6.7415,scheduled
+2015-01-27,v2-qqq_ext,CORE,SELL,-50.025,209.3377,scheduled
+2015-01-27,v2-qqq_ext,LEV,BUY,49.975,6.7646,scheduled
+2015-01-30,v2-qqq_ext,CORE,BUY,49.687,206.8625,scheduled
+2015-01-30,v2-qqq_ext,LEV,SELL,-49.737,6.6147,scheduled
+2015-02-13,v2-qqq_ext,CORE,SELL,-50.025,215.6291,scheduled
+2015-02-13,v2-qqq_ext,LEV,BUY,49.975,7.5122,scheduled
+2015-04-06,v2-qqq_ext,CORE,BUY,48.989,212.7585,scheduled
+2015-04-06,v2-qqq_ext,LEV,SELL,-49.038,7.1323,scheduled
+2015-04-23,v2-qqq_ext,CORE,SELL,-50.025,217.7105,scheduled
+2015-04-23,v2-qqq_ext,LEV,BUY,49.975,7.9135,scheduled
+2015-05-08,v2-qqq_ext,CORE,BUY,49.894,218.4668,scheduled
+2015-05-08,v2-qqq_ext,LEV,SELL,-49.944,7.9232,scheduled
+2015-05-22,v2-qqq_ext,CORE,SELL,-50.025,220.7044,scheduled
+2015-05-22,v2-qqq_ext,LEV,BUY,49.975,8.3559,scheduled
+2015-06-30,v2-qqq_ext,CORE,BUY,48.484,215.7609,scheduled
+2015-06-30,v2-qqq_ext,LEV,SELL,-48.533,7.703,scheduled
+2015-07-16,v2-qqq_ext,CORE,SELL,-50.025,220.56,scheduled
+2015-07-16,v2-qqq_ext,LEV,BUY,49.975,8.5208,scheduled
+2015-08-21,v2-qqq_ext,CORE,BUY,47.005,210.0041,scheduled
+2015-08-21,v2-qqq_ext,LEV,SELL,-47.052,7.2097,scheduled
+2015-08-26,v2-qqq_ext,CORE,SELL,-100.0,199.9583,scheduled
+2015-10-20,v2-qqq_ext,CORE,BUY,99.95,212.1319,scheduled
+2015-11-03,v2-qqq_ext,CORE,SELL,-50.025,219.1639,scheduled
+2015-11-03,v2-qqq_ext,LEV,BUY,49.975,8.8382,scheduled
+2015-12-14,v2-qqq_ext,CORE,BUY,47.233,220.6708,scheduled
+2015-12-14,v2-qqq_ext,LEV,SELL,-47.28,7.9808,scheduled
+2016-01-12,v2-qqq_ext,CORE,SELL,-100.0,214.135,scheduled
+2016-04-01,v2-qqq_ext,CORE,BUY,99.95,218.8394,scheduled
+2016-04-15,v2-qqq_ext,CORE,SELL,-50.025,218.1673,scheduled
+2016-04-15,v2-qqq_ext,LEV,BUY,49.975,7.695,scheduled
+2016-05-03,v2-qqq_ext,CORE,BUY,46.651,217.0164,scheduled
+2016-05-03,v2-qqq_ext,LEV,SELL,-46.697,6.7059,scheduled
+2016-05-27,v2-qqq_ext,CORE,SELL,-50.025,218.6714,scheduled
+2016-05-27,v2-qqq_ext,LEV,BUY,49.975,7.3904,scheduled
+2016-06-16,v2-qqq_ext,CORE,BUY,48.29,218.0833,scheduled
+2016-06-16,v2-qqq_ext,LEV,SELL,-48.338,6.8963,scheduled
+2016-07-11,v2-qqq_ext,CORE,SELL,-40.024,218.7743,scheduled
+2016-07-11,v2-qqq_ext,LEV,BUY,39.984,7.554,scheduled
+2016-07-26,v2-qqq_ext,CORE,SELL,-9.282,229.376,drift > band
+2016-07-26,v2-qqq_ext,LEV,BUY,9.272,8.1615,drift > band
+2016-10-18,v2-qqq_ext,CORE,BUY,53.269,225.2053,scheduled
+2016-10-18,v2-qqq_ext,LEV,SELL,-53.322,9.1537,scheduled
+2016-11-25,v2-qqq_ext,CORE,SELL,-50.025,224.8413,scheduled
+2016-11-25,v2-qqq_ext,LEV,BUY,49.975,9.1687,scheduled
+2016-12-05,v2-qqq_ext,CORE,BUY,48.462,224.8073,scheduled
+2016-12-05,v2-qqq_ext,LEV,SELL,-48.511,8.637,scheduled
+2016-12-19,v2-qqq_ext,CORE,SELL,-50.025,231.4093,scheduled
+2016-12-19,v2-qqq_ext,LEV,BUY,49.975,9.4856,scheduled
+2017-02-21,v2-qqq_ext,CORE,BUY,4.934,241.9548,drift > band
+2017-02-21,v2-qqq_ext,LEV,SELL,-4.939,12.091,drift > band
+2017-04-13,v2-qqq_ext,CORE,BUY,50.279,242.7654,scheduled
+2017-04-13,v2-qqq_ext,LEV,SELL,-50.329,12.2924,scheduled
+2017-04-28,v2-qqq_ext,CORE,SELL,-50.025,245.4182,scheduled
+2017-04-28,v2-qqq_ext,LEV,BUY,49.975,13.8953,scheduled
+2017-07-05,v2-qqq_ext,CORE,BUY,49.108,253.8042,scheduled
+2017-07-05,v2-qqq_ext,LEV,SELL,-49.157,13.8937,scheduled
+2017-07-19,v2-qqq_ext,CORE,SELL,-50.025,259.4519,scheduled
+2017-07-19,v2-qqq_ext,LEV,BUY,49.975,16.0739,scheduled
+2017-08-22,v2-qqq_ext,CORE,BUY,48.902,258.9812,scheduled
+2017-08-22,v2-qqq_ext,LEV,SELL,-48.951,15.3856,scheduled
+2017-09-06,v2-qqq_ext,CORE,SELL,-50.025,260.0508,scheduled
+2017-09-06,v2-qqq_ext,LEV,BUY,49.975,16.4207,scheduled
+2018-01-22,v2-qqq_ext,CORE,BUY,5.09,315.9222,drift > band
+2018-01-22,v2-qqq_ext,LEV,SELL,-5.095,24.4727,drift > band
+2018-02-05,v2-qqq_ext,CORE,BUY,48.539,313.766,scheduled
+2018-02-05,v2-qqq_ext,LEV,SELL,-48.587,22.9701,scheduled
+2018-02-26,v2-qqq_ext,CORE,SELL,-30.021,320.1912,scheduled
+2018-02-26,v2-qqq_ext,LEV,BUY,29.991,25.0243,scheduled
+2018-03-02,v2-qqq_ext,CORE,BUY,28.414,306.2107,scheduled
+2018-03-02,v2-qqq_ext,LEV,SELL,-28.443,22.1958,scheduled
+2018-03-16,v2-qqq_ext,CORE,SELL,-50.025,322.7356,scheduled
+2018-03-16,v2-qqq_ext,LEV,BUY,49.975,26.1415,scheduled
+2018-03-23,v2-qqq_ext,CORE,BUY,47.14,306.3299,scheduled
+2018-03-23,v2-qqq_ext,LEV,SELL,-47.187,22.1693,scheduled
+2018-04-20,v2-qqq_ext,CORE,SELL,-30.021,314.9265,scheduled
+2018-04-20,v2-qqq_ext,LEV,BUY,29.991,22.4069,scheduled
+2018-04-25,v2-qqq_ext,CORE,BUY,28.371,304.9907,scheduled
+2018-04-25,v2-qqq_ext,LEV,SELL,-28.399,20.0826,scheduled
+2018-05-09,v2-qqq_ext,CORE,SELL,-50.025,315.5314,scheduled
+2018-05-09,v2-qqq_ext,LEV,BUY,49.975,23.0074,scheduled
+2018-08-30,v2-qqq_ext,CORE,BUY,5.39,349.074,drift > band
+2018-08-30,v2-qqq_ext,LEV,SELL,-5.396,31.6076,drift > band
+2018-10-10,v2-qqq_ext,CORE,BUY,47.166,341.1105,scheduled
+2018-10-10,v2-qqq_ext,LEV,SELL,-47.214,27.6258,scheduled
+2018-10-31,v2-qqq_ext,CORE,SELL,-100.0,314.564,scheduled
+2019-02-21,v2-qqq_ext,CORE,BUY,99.95,330.7225,scheduled
+2019-03-07,v2-qqq_ext,CORE,SELL,-50.025,328.2838,scheduled
+2019-03-07,v2-qqq_ext,LEV,BUY,49.975,22.5159,scheduled
+2019-04-18,v2-qqq_ext,CORE,BUY,5.064,337.6896,drift > band
+2019-04-18,v2-qqq_ext,LEV,SELL,-5.069,28.3842,drift > band
+2019-05-08,v2-qqq_ext,CORE,BUY,48.877,340.3095,scheduled
+2019-05-08,v2-qqq_ext,LEV,SELL,-48.926,27.4009,scheduled
+2019-06-20,v2-qqq_ext,CORE,SELL,-50.025,362.403,scheduled
+2019-06-20,v2-qqq_ext,LEV,BUY,49.975,28.6064,scheduled
+2019-08-06,v2-qqq_ext,CORE,BUY,47.908,346.3386,scheduled
+2019-08-06,v2-qqq_ext,LEV,SELL,-47.956,25.1914,scheduled
+2019-09-10,v2-qqq_ext,CORE,SELL,-40.024,355.2799,scheduled
+2019-09-10,v2-qqq_ext,LEV,BUY,39.984,27.9882,scheduled
+2019-09-13,v2-qqq_ext,CORE,SELL,-9.024,356.0688,drift > band
+2019-09-13,v2-qqq_ext,LEV,BUY,9.015,29.2148,drift > band
+2019-10-02,v2-qqq_ext,CORE,BUY,47.515,352.0376,scheduled
+2019-10-02,v2-qqq_ext,LEV,SELL,-47.563,26.1992,scheduled
+2019-10-16,v2-qqq_ext,CORE,SELL,-50.025,352.6093,scheduled
+2019-10-16,v2-qqq_ext,LEV,BUY,49.975,29.0437,scheduled
+2019-12-20,v2-qqq_ext,CORE,BUY,5.494,370.3345,drift > band
+2019-12-20,v2-qqq_ext,LEV,SELL,-5.5,38.0394,drift > band
+2020-01-28,v2-qqq_ext,CORE,BUY,51.691,384.2107,scheduled
+2020-01-28,v2-qqq_ext,LEV,SELL,-51.742,42.3147,scheduled
+2020-02-11,v2-qqq_ext,CORE,SELL,-50.025,394.1506,scheduled
+2020-02-11,v2-qqq_ext,LEV,BUY,49.975,50.3827,scheduled
+2020-02-25,v2-qqq_ext,CORE,BUY,47.104,384.0781,scheduled
+2020-02-25,v2-qqq_ext,LEV,SELL,-47.151,43.8016,scheduled
+2020-03-17,v2-qqq_ext,CORE,SELL,-100.0,309.2417,scheduled
+2020-04-14,v2-qqq_ext,CORE,BUY,99.95,349.3463,scheduled
+2020-04-29,v2-qqq_ext,CORE,SELL,-20.016,355.5639,scheduled
+2020-04-29,v2-qqq_ext,LEV,BUY,19.996,30.5497,scheduled
+2020-05-05,v2-qqq_ext,CORE,SELL,-4.83,355.9192,drift > band
+2020-05-05,v2-qqq_ext,LEV,BUY,4.825,30.9123,drift > band
+2020-05-20,v2-qqq_ext,CORE,SELL,-7.801,371.1703,drift > band
+2020-05-20,v2-qqq_ext,LEV,BUY,7.793,36.1406,drift > band
+2020-05-27,v2-qqq_ext,CORE,SELL,-5.069,367.8217,drift > band
+2020-05-27,v2-qqq_ext,LEV,BUY,5.064,35.7112,drift > band
+2020-05-29,v2-qqq_ext,CORE,SELL,-5.044,376.6153,drift > band
+2020-05-29,v2-qqq_ext,LEV,BUY,5.039,36.5022,drift > band
+2020-06-12,v2-qqq_ext,CORE,BUY,47.026,382.2112,scheduled
+2020-06-12,v2-qqq_ext,LEV,SELL,-47.073,40.2694,scheduled
+2020-06-26,v2-qqq_ext,CORE,SELL,-40.024,386.0731,scheduled
+2020-06-26,v2-qqq_ext,LEV,BUY,39.984,43.8472,scheduled
+2020-07-01,v2-qqq_ext,CORE,BUY,5.219,389.9517,drift > band
+2020-07-01,v2-qqq_ext,LEV,SELL,-5.224,44.7,drift > band
+2020-07-13,v2-qqq_ext,CORE,SELL,-10.729,404.8863,drift > band
+2020-07-13,v2-qqq_ext,LEV,BUY,10.718,55.7506,drift > band
+2020-07-21,v2-qqq_ext,CORE,BUY,9.897,411.6983,drift > band
+2020-07-21,v2-qqq_ext,LEV,SELL,-9.907,56.4688,drift > band
+2020-08-04,v2-qqq_ext,CORE,SELL,-5.841,425.795,drift > band
+2020-08-04,v2-qqq_ext,LEV,BUY,5.835,56.3924,drift > band
+2020-08-13,v2-qqq_ext,CORE,BUY,5.549,432.4821,drift > band
+2020-08-13,v2-qqq_ext,LEV,SELL,-5.554,58.5681,drift > band
+2020-08-21,v2-qqq_ext,CORE,SELL,-8.486,439.7132,drift > band
+2020-08-21,v2-qqq_ext,LEV,BUY,8.477,63.4134,drift > band
+2020-09-04,v2-qqq_ext,CORE,BUY,15.871,444.0286,drift > band
+2020-09-04,v2-qqq_ext,LEV,SELL,-15.887,66.3341,drift > band
+2020-09-15,v2-qqq_ext,CORE,BUY,8.206,442.3792,drift > band
+2020-09-15,v2-qqq_ext,LEV,SELL,-8.215,61.0343,drift > band
+2020-09-22,v2-qqq_ext,CORE,BUY,23.578,431.3052,scheduled
+2020-09-22,v2-qqq_ext,LEV,SELL,-23.602,55.1511,scheduled
+2020-10-12,v2-qqq_ext,CORE,SELL,-35.023,462.3961,scheduled
+2020-10-12,v2-qqq_ext,LEV,BUY,34.988,67.685,scheduled
+2020-10-13,v2-qqq_ext,CORE,BUY,6.147,465.8733,drift > band
+2020-10-13,v2-qqq_ext,LEV,SELL,-6.153,71.7074,drift > band
+2020-10-15,v2-qqq_ext,CORE,SELL,-6.564,456.6005,drift > band
+2020-10-15,v2-qqq_ext,LEV,BUY,6.558,65.1735,drift > band
+2020-10-22,v2-qqq_ext,CORE,SELL,-5.207,450.2344,drift > band
+2020-10-22,v2-qqq_ext,LEV,BUY,5.201,63.6921,drift > band
+2020-10-27,v2-qqq_ext,CORE,BUY,39.252,446.2845,scheduled
+2020-10-27,v2-qqq_ext,LEV,SELL,-39.291,61.2897,scheduled
+2020-11-10,v2-qqq_ext,CORE,SELL,-30.021,449.0217,scheduled
+2020-11-10,v2-qqq_ext,LEV,BUY,29.991,62.5534,scheduled
+2020-12-01,v2-qqq_ext,CORE,SELL,-7.048,462.6636,drift > band
+2020-12-01,v2-qqq_ext,LEV,BUY,7.041,73.927,drift > band
+2020-12-04,v2-qqq_ext,CORE,SELL,-9.285,459.4537,drift > band
+2020-12-04,v2-qqq_ext,LEV,BUY,9.276,75.6417,drift > band
+2021-01-28,v2-qqq_ext,CORE,BUY,52.32,484.5073,scheduled
+2021-01-28,v2-qqq_ext,LEV,SELL,-52.372,87.7128,scheduled
+2021-02-11,v2-qqq_ext,CORE,SELL,-45.025,494.2385,scheduled
+2021-02-11,v2-qqq_ext,LEV,BUY,44.98,98.9048,scheduled
+2021-02-18,v2-qqq_ext,CORE,SELL,-5.7,489.5428,drift > band
+2021-02-18,v2-qqq_ext,LEV,BUY,5.694,95.2406,drift > band
+2021-03-02,v2-qqq_ext,CORE,BUY,9.236,473.4163,drift > band
+2021-03-02,v2-qqq_ext,LEV,SELL,-9.245,89.3505,drift > band
+2021-03-05,v2-qqq_ext,CORE,BUY,37.067,451.0559,scheduled
+2021-03-05,v2-qqq_ext,LEV,SELL,-37.104,75.3311,scheduled
+2021-04-07,v2-qqq_ext,CORE,SELL,-40.024,491.4868,scheduled
+2021-04-07,v2-qqq_ext,LEV,BUY,39.984,92.6392,scheduled
+2021-04-12,v2-qqq_ext,CORE,SELL,-9.211,500.3545,drift > band
+2021-04-12,v2-qqq_ext,LEV,BUY,9.202,97.4712,drift > band
+2021-04-16,v2-qqq_ext,CORE,BUY,5.589,514.955,drift > band
+2021-04-16,v2-qqq_ext,LEV,SELL,-5.594,102.718,drift > band
+2021-04-20,v2-qqq_ext,CORE,SELL,-5.522,507.6994,drift > band
+2021-04-20,v2-qqq_ext,LEV,BUY,5.516,99.168,drift > band
+2021-05-13,v2-qqq_ext,CORE,BUY,47.293,474.1096,scheduled
+2021-05-13,v2-qqq_ext,LEV,SELL,-47.34,83.2518,scheduled
+2021-05-27,v2-qqq_ext,CORE,SELL,-45.025,494.9802,scheduled
+2021-05-27,v2-qqq_ext,LEV,BUY,44.98,94.086,scheduled
+2021-06-04,v2-qqq_ext,CORE,SELL,-5.192,490.3224,drift > band
+2021-06-04,v2-qqq_ext,LEV,BUY,5.187,92.4888,drift > band
+2021-06-07,v2-qqq_ext,CORE,BUY,5.281,498.5631,drift > band
+2021-06-07,v2-qqq_ext,LEV,SELL,-5.286,95.1165,drift > band
+2021-09-23,v2-qqq_ext,CORE,BUY,49.165,566.5723,scheduled
+2021-09-23,v2-qqq_ext,LEV,SELL,-49.214,128.0247,scheduled
+2021-10-21,v2-qqq_ext,CORE,SELL,-50.025,572.76,scheduled
+2021-10-21,v2-qqq_ext,LEV,BUY,49.975,130.497,scheduled
+2021-11-22,v2-qqq_ext,CORE,BUY,5.196,589.35,drift > band
+2021-11-22,v2-qqq_ext,LEV,SELL,-5.201,165.4385,drift > band
+2021-12-02,v2-qqq_ext,CORE,BUY,47.394,559.3085,scheduled
+2021-12-02,v2-qqq_ext,LEV,SELL,-47.442,141.7199,scheduled
+2021-12-16,v2-qqq_ext,CORE,SELL,-40.024,580.5707,scheduled
+2021-12-16,v2-qqq_ext,LEV,BUY,39.984,154.4471,scheduled
+2021-12-28,v2-qqq_ext,CORE,BUY,5.971,583.6987,drift > band
+2021-12-28,v2-qqq_ext,LEV,SELL,-5.977,161.69,drift > band
+2021-12-30,v2-qqq_ext,CORE,SELL,-5.5,583.0698,drift > band
+2021-12-30,v2-qqq_ext,LEV,BUY,5.495,158.0155,drift > band
+2022-01-10,v2-qqq_ext,CORE,BUY,35.561,569.951,scheduled
+2022-01-10,v2-qqq_ext,LEV,SELL,-35.596,128.056,scheduled
+2022-01-26,v2-qqq_ext,CORE,SELL,-100.0,535.0872,scheduled
+2023-02-03,v2-qqq_ext,CORE,BUY,99.95,505.81,scheduled
+2023-02-17,v2-qqq_ext,CORE,SELL,-35.023,503.707,scheduled
+2023-02-17,v2-qqq_ext,LEV,BUY,34.988,45.8318,scheduled
+2023-03-03,v2-qqq_ext,CORE,SELL,-6.189,497.7638,drift > band
+2023-03-03,v2-qqq_ext,LEV,BUY,6.183,42.9736,drift > band
+2023-03-09,v2-qqq_ext,CORE,SELL,-9.285,496.0265,drift > band
+2023-03-09,v2-qqq_ext,LEV,BUY,9.275,44.1242,drift > band
+2023-03-15,v2-qqq_ext,CORE,BUY,4.869,478.1971,drift > band
+2023-03-15,v2-qqq_ext,LEV,SELL,-4.874,42.3203,drift > band
+2023-03-17,v2-qqq_ext,CORE,BUY,7.712,482.0373,drift > band
+2023-03-17,v2-qqq_ext,LEV,SELL,-7.72,47.5865,drift > band
+2023-03-20,v2-qqq_ext,CORE,SELL,-5.186,476.1254,drift > band
+2023-03-20,v2-qqq_ext,LEV,BUY,5.181,46.6443,drift > band
+2023-04-13,v2-qqq_ext,CORE,SELL,-4.849,518.1878,drift > band
+2023-04-13,v2-qqq_ext,LEV,BUY,4.844,51.08,drift > band
+2023-05-19,v2-qqq_ext,CORE,BUY,5.305,505.8543,drift > band
+2023-05-19,v2-qqq_ext,LEV,SELL,-5.31,61.7077,drift > band
+2023-06-15,v2-qqq_ext,CORE,BUY,5.454,504.5658,drift > band
+2023-06-15,v2-qqq_ext,LEV,SELL,-5.459,76.631,drift > band
+2023-08-14,v2-qqq_ext,CORE,BUY,47.69,542.285,scheduled
+2023-08-14,v2-qqq_ext,LEV,SELL,-47.738,75.2299,scheduled
+2023-09-01,v2-qqq_ext,CORE,SELL,-50.025,542.5625,scheduled
+2023-09-01,v2-qqq_ext,LEV,BUY,49.975,83.7969,scheduled
+2023-09-20,v2-qqq_ext,CORE,BUY,47.711,548.4697,scheduled
+2023-09-20,v2-qqq_ext,LEV,SELL,-47.759,77.4404,scheduled
+2023-10-13,v2-qqq_ext,CORE,SELL,-50.025,548.6555,scheduled
+2023-10-13,v2-qqq_ext,LEV,BUY,49.975,76.1789,scheduled
+2023-10-23,v2-qqq_ext,CORE,BUY,47.327,525.2334,scheduled
+2023-10-23,v2-qqq_ext,LEV,SELL,-47.374,65.65,scheduled
+2023-11-08,v2-qqq_ext,CORE,SELL,-50.025,551.0721,scheduled
+2023-11-08,v2-qqq_ext,LEV,BUY,49.975,76.4282,scheduled
+2023-11-13,v2-qqq_ext,CORE,BUY,5.275,559.7161,drift > band
+2023-11-13,v2-qqq_ext,LEV,SELL,-5.28,78.495,drift > band
+2024-04-18,v2-qqq_ext,CORE,BUY,46.291,721.2846,scheduled
+2024-04-18,v2-qqq_ext,LEV,SELL,-46.337,106.7552,scheduled
+2024-05-09,v2-qqq_ext,CORE,SELL,-45.025,739.6714,scheduled
+2024-05-09,v2-qqq_ext,LEV,BUY,44.98,115.9479,scheduled
+2024-07-29,v2-qqq_ext,CORE,BUY,46.42,795.0865,scheduled
+2024-07-29,v2-qqq_ext,LEV,SELL,-46.466,132.2213,scheduled
+2024-08-20,v2-qqq_ext,CORE,SELL,-30.021,834.878,scheduled
+2024-08-20,v2-qqq_ext,LEV,BUY,29.991,141.6678,scheduled
+2024-08-23,v2-qqq_ext,CORE,SELL,-5.19,834.5045,drift > band
+2024-08-23,v2-qqq_ext,LEV,BUY,5.185,140.3473,drift > band
+2024-08-30,v2-qqq_ext,CORE,SELL,-5.507,828.3394,drift > band
+2024-08-30,v2-qqq_ext,LEV,BUY,5.502,136.2487,drift > band
+2024-09-06,v2-qqq_ext,CORE,BUY,38.365,801.9986,scheduled
+2024-09-06,v2-qqq_ext,LEV,SELL,-38.404,123.3685,scheduled
+2024-09-20,v2-qqq_ext,CORE,SELL,-40.024,845.4331,scheduled
+2024-09-20,v2-qqq_ext,LEV,BUY,39.984,140.5374,scheduled
+2024-09-23,v2-qqq_ext,CORE,SELL,-4.933,848.602,drift > band
+2024-09-23,v2-qqq_ext,LEV,BUY,4.928,141.4752,drift > band
+2024-10-02,v2-qqq_ext,CORE,SELL,-5.25,840.2823,drift > band
+2024-10-02,v2-qqq_ext,LEV,BUY,5.245,138.6955,drift > band
+2024-10-08,v2-qqq_ext,CORE,BUY,50.12,855.1456,scheduled
+2024-10-08,v2-qqq_ext,LEV,SELL,-50.17,142.1115,scheduled
+2024-10-22,v2-qqq_ext,CORE,SELL,-50.025,875.5238,scheduled
+2024-10-22,v2-qqq_ext,LEV,BUY,49.975,148.4889,scheduled
+2024-11-01,v2-qqq_ext,CORE,BUY,49.21,857.0151,scheduled
+2024-11-01,v2-qqq_ext,LEV,SELL,-49.26,141.1083,scheduled
+2024-11-15,v2-qqq_ext,CORE,SELL,-50.025,885.1522,scheduled
+2024-11-15,v2-qqq_ext,LEV,BUY,49.975,155.6555,scheduled
+2024-11-20,v2-qqq_ext,CORE,BUY,4.958,885.1522,drift > band
+2024-11-20,v2-qqq_ext,LEV,SELL,-4.963,155.4135,drift > band
+2024-11-21,v2-qqq_ext,CORE,SELL,-4.712,890.5739,drift > band
+2024-11-21,v2-qqq_ext,LEV,BUY,4.708,158.2068,drift > band
+2024-12-19,v2-qqq_ext,CORE,BUY,51.689,892.6305,scheduled
+2024-12-19,v2-qqq_ext,LEV,SELL,-51.741,170.0143,scheduled
+2025-01-08,v2-qqq_ext,CORE,SELL,-45.025,904.7401,scheduled
+2025-01-08,v2-qqq_ext,LEV,BUY,44.98,163.4617,scheduled
+2025-01-15,v2-qqq_ext,CORE,BUY,44.473,908.8616,scheduled
+2025-01-15,v2-qqq_ext,LEV,SELL,-44.517,161.0319,scheduled
+2025-01-31,v2-qqq_ext,CORE,SELL,-45.025,944.268,scheduled
+2025-01-31,v2-qqq_ext,LEV,BUY,44.98,172.7226,scheduled
+2025-02-06,v2-qqq_ext,CORE,SELL,-5.397,959.9106,drift > band
+2025-02-06,v2-qqq_ext,LEV,BUY,5.391,172.8091,drift > band
+2025-02-27,v2-qqq_ext,CORE,BUY,48.831,943.2376,scheduled
+2025-02-27,v2-qqq_ext,LEV,SELL,-48.88,162.3639,scheduled
+2025-03-13,v2-qqq_ext,CORE,SELL,-100.0,870.8322,scheduled
+2025-05-15,v2-qqq_ext,CORE,BUY,99.95,975.627,scheduled
+2025-05-30,v2-qqq_ext,CORE,SELL,-50.025,985.0116,scheduled
+2025-05-30,v2-qqq_ext,LEV,BUY,49.975,144.0632,scheduled
+2025-09-16,v2-qqq_ext,CORE,BUY,5.29,1141.1249,drift > band
+2025-09-16,v2-qqq_ext,LEV,SELL,-5.296,206.4134,drift > band
+2025-10-17,v2-qqq_ext,CORE,BUY,50.602,1128.8447,scheduled
+2025-10-17,v2-qqq_ext,LEV,SELL,-50.653,209.5936,scheduled
+2025-10-31,v2-qqq_ext,CORE,SELL,-45.025,1153.5671,scheduled
+2025-10-31,v2-qqq_ext,LEV,BUY,44.98,248.2809,scheduled
+2025-11-10,v2-qqq_ext,CORE,SELL,-6.412,1129.7866,drift > band
+2025-11-10,v2-qqq_ext,LEV,BUY,6.405,229.6716,drift > band
+2025-11-19,v2-qqq_ext,CORE,BUY,47.962,1092.7736,scheduled
+2025-11-19,v2-qqq_ext,LEV,SELL,-48.01,205.1402,scheduled
+2025-12-04,v2-qqq_ext,CORE,SELL,-45.025,1130.069,scheduled
+2025-12-04,v2-qqq_ext,LEV,BUY,44.98,233.3565,scheduled
+2025-12-08,v2-qqq_ext,CORE,SELL,-5.03,1142.9718,drift > band
+2025-12-08,v2-qqq_ext,LEV,BUY,5.025,235.7549,drift > band
+2025-12-18,v2-qqq_ext,CORE,BUY,48.426,1110.1971,scheduled
+2025-12-18,v2-qqq_ext,LEV,SELL,-48.474,215.4329,scheduled
+2026-01-08,v2-qqq_ext,CORE,SELL,-50.025,1133.4879,scheduled
+2026-01-08,v2-qqq_ext,LEV,BUY,49.975,229.4223,scheduled
+2026-02-06,v2-qqq_ext,CORE,BUY,47.311,1112.104,scheduled
+2026-02-06,v2-qqq_ext,LEV,SELL,-47.358,202.5011,scheduled
+2026-03-31,v2-qqq_ext,CORE,SELL,-100.0,1034.8221,scheduled
+2026-04-15,v2-qqq_ext,CORE,BUY,99.95,1197.8562,scheduled
+2026-04-29,v2-qqq_ext,CORE,SELL,-50.025,1242.0705,scheduled
+2026-04-29,v2-qqq_ext,LEV,BUY,49.975,257.2332,scheduled
+2026-06-08,v2-qqq_ext,CORE,BUY,12.772,1402.7378,drift > band
+2026-06-08,v2-qqq_ext,LEV,SELL,-12.784,324.7045,drift > band
+2026-06-16,v2-qqq_ext,CORE,BUY,5.624,1497.0361,drift > band
+2026-06-16,v2-qqq_ext,LEV,SELL,-5.629,355.6847,drift > band
+2026-06-30,v2-qqq_ext,CORE,BUY,7.983,1507.109,drift > band
+2026-06-30,v2-qqq_ext,LEV,SELL,-7.99,327.3679,drift > band
+2026-07-08,v2-qqq_ext,CORE,SELL,-5.279,1402.4724,drift > band
+2026-07-08,v2-qqq_ext,LEV,BUY,5.274,300.1803,drift > band
+2026-07-20,v2-qqq_ext,CORE,BUY,29.85,1384.5034,scheduled
+2026-07-20,v2-qqq_ext,LEV,SELL,-29.88,294.6395,scheduled
+2026-08-12,v2-qqq_ext,CORE,SELL,-40.024,1436.3713,scheduled
+2026-08-12,v2-qqq_ext,LEV,BUY,39.984,321.3384,scheduled
+2026-08-25,v2-qqq_ext,CORE,BUY,38.871,1400.6234,scheduled
+2026-08-25,v2-qqq_ext,LEV,SELL,-38.91,299.3637,scheduled
+2026-09-09,v2-qqq_ext,CORE,SELL,-50.025,1422.3376,scheduled
+2026-09-09,v2-qqq_ext,LEV,BUY,49.975,304.4586,scheduled
+2026-09-17,v2-qqq_ext,CORE,BUY,50.397,1389.3395,scheduled
+2026-09-17,v2-qqq_ext,LEV,SELL,-50.447,302.7626,scheduled
+2026-10-01,v2-qqq_ext,CORE,SELL,-50.025,1437.0998,scheduled
+2026-10-01,v2-qqq_ext,LEV,BUY,49.975,336.4388,scheduled
+2026-10-21,v2-qqq_ext,CORE,BUY,48.959,1362.0679,scheduled
+2026-10-21,v2-qqq_ext,LEV,SELL,-49.008,306.4615,scheduled
+2026-11-19,v2-qqq_ext,CORE,SELL,-100.0,1226.7254,scheduled

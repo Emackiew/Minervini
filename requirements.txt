@@ -5,3 +5,4 @@ requests>=2.31
 lxml>=5.0
 robin_stocks>=3.1.0
 tabulate>=0.9
+matplotlib>=3.7

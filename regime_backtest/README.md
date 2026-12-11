@@ -1,0 +1,23 @@
+# QQQ 4-regime rotation backtest (SPMO / TQQQ / cash / SQQQ)
+
+Research backtest. Not advice, and it places no orders.
+
+```bash
+pip install -r ../requirements.txt
+python regime_backtest.py            # uses data_cache.pkl if present, else downloads from Yahoo
+python regime_backtest.py --refresh  # force a fresh download
+python regime_backtest.py --no-sensitivity   # skip the 81-combo grid (~10 s instead of ~40 s)
+```
+
+All parameters live in the `Config` dataclass at the top of `regime_backtest.py`.
+
+| File | What |
+|---|---|
+| `output/regime_backtest_report.html` | Self-contained report: verdict, then charts, metrics, SQQQ scorecard, crisis table, sensitivity, current state, data checks, assumptions |
+| `output/daily_regimes.csv` | Real-ETF period: signals, conditions, regime, SQQQ flags, weights and equity for exit variants A and B |
+| `output/daily_regimes_extended.csv` | Same for the 2000+ synthetic run |
+| `output/trades.csv` / `trades_extended.csv` | Every execution (date, ticker, side, % of equity, fill price, reason) |
+| `output/sqqq_trades.csv` | SQQQ sleeve round trips for every run |
+| `output/sensitivity_grid_*.csv` | All 81 parameter combinations |
+| `verdict.html`, `assumptions.html` | Hand-written text pulled into the report |
+| `robinhood_spotcheck.json` | Closes pulled with read-only Robinhood MCP calls, used for the cross-check |

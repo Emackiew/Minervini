@@ -1,0 +1,345 @@
+date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
+2015-10-14,real-A-tbill,SPMO,BUY,99.95,22.2028,initial
+2015-11-20,real-A-tbill,SPMO,SELL,-50.025,22.8991,regime/sleeve change
+2015-11-20,real-A-tbill,TQQQ,BUY,49.975,2.4112,regime/sleeve change
+2015-12-23,real-A-tbill,SPMO,SELL,-51.188,22.8201,regime/sleeve change
+2015-12-23,real-A-tbill,TQQQ,SELL,-48.812,2.2914,regime/sleeve change
+2016-03-04,real-A-tbill,SPMO,BUY,99.95,22.2983,regime/sleeve change
+2016-05-03,real-A-tbill,SPMO,SELL,-100.0,22.8493,regime/sleeve change
+2016-05-27,real-A-tbill,SPMO,BUY,99.95,23.0236,regime/sleeve change
+2016-06-16,real-A-tbill,SPMO,SELL,-100.0,22.9616,regime/sleeve change
+2016-07-06,real-A-tbill,SPMO,BUY,99.95,23.0344,regime/sleeve change
+2016-07-20,real-A-tbill,SPMO,SELL,-50.025,23.0344,regime/sleeve change
+2016-07-20,real-A-tbill,TQQQ,BUY,49.975,2.1868,regime/sleeve change
+2016-10-18,real-A-tbill,SPMO,SELL,-47.317,23.7115,regime/sleeve change
+2016-10-18,real-A-tbill,TQQQ,SELL,-52.683,2.5063,regime/sleeve change
+2016-11-25,real-A-tbill,SPMO,BUY,99.95,23.6732,regime/sleeve change
+2016-12-05,real-A-tbill,SPMO,SELL,-100.0,23.6696,regime/sleeve change
+2016-12-21,real-A-tbill,SPMO,BUY,99.95,24.5025,regime/sleeve change
+2017-01-06,real-A-tbill,SPMO,SELL,-50.025,24.462,regime/sleeve change
+2017-01-06,real-A-tbill,TQQQ,BUY,49.975,2.672,regime/sleeve change
+2017-03-16,real-A-tbill,SPMO,BUY,5.091,25.9253,drift > band
+2017-03-16,real-A-tbill,TQQQ,SELL,-5.096,3.4742,drift > band
+2017-06-05,real-A-tbill,SPMO,BUY,5.267,26.5298,drift > band
+2017-06-05,real-A-tbill,TQQQ,SELL,-5.272,4.3929,drift > band
+2017-07-05,real-A-tbill,SPMO,SELL,-53.891,26.7226,regime/sleeve change
+2017-07-05,real-A-tbill,TQQQ,SELL,-46.109,3.7859,regime/sleeve change
+2017-07-19,real-A-tbill,SPMO,BUY,99.95,27.3173,regime/sleeve change
+2017-08-02,real-A-tbill,SPMO,SELL,-50.025,27.7137,regime/sleeve change
+2017-08-02,real-A-tbill,TQQQ,BUY,49.975,4.4586,regime/sleeve change
+2017-08-22,real-A-tbill,SPMO,SELL,-51.135,27.2677,regime/sleeve change
+2017-08-22,real-A-tbill,TQQQ,SELL,-48.865,4.192,regime/sleeve change
+2017-09-14,real-A-tbill,SPMO,BUY,99.95,27.3173,regime/sleeve change
+2017-09-28,real-A-tbill,SPMO,SELL,-50.025,27.9702,regime/sleeve change
+2017-09-28,real-A-tbill,TQQQ,BUY,49.975,4.4,regime/sleeve change
+2018-01-09,real-A-tbill,SPMO,BUY,5.228,32.2459,drift > band
+2018-01-09,real-A-tbill,TQQQ,SELL,-5.233,6.2579,drift > band
+2018-02-12,real-A-tbill,SPMO,SELL,-52.395,31.5739,regime/sleeve change
+2018-02-12,real-A-tbill,TQQQ,SELL,-47.605,5.5675,regime/sleeve change
+2018-02-27,real-A-tbill,SPMO,BUY,99.95,33.9531,regime/sleeve change
+2018-03-13,real-A-tbill,SPMO,SELL,-50.025,34.5052,regime/sleeve change
+2018-03-13,real-A-tbill,TQQQ,BUY,49.975,7.336,regime/sleeve change
+2018-03-27,real-A-tbill,SPMO,SELL,-52.351,32.676,regime/sleeve change
+2018-03-27,real-A-tbill,TQQQ,SELL,-47.649,6.3232,regime/sleeve change
+2018-04-20,real-A-tbill,SPMO,BUY,99.95,33.1581,regime/sleeve change
+2018-04-25,real-A-tbill,SPMO,SELL,-100.0,32.112,regime/sleeve change
+2018-05-09,real-A-tbill,SPMO,BUY,99.95,33.2218,regime/sleeve change
+2018-05-23,real-A-tbill,SPMO,SELL,-50.025,33.6766,regime/sleeve change
+2018-05-23,real-A-tbill,TQQQ,BUY,49.975,6.2761,regime/sleeve change
+2018-08-28,real-A-tbill,SPMO,BUY,5.153,36.398,drift > band
+2018-08-28,real-A-tbill,TQQQ,SELL,-5.158,8.3429,drift > band
+2018-10-10,real-A-tbill,SPMO,SELL,-52.416,35.915,regime/sleeve change
+2018-10-10,real-A-tbill,TQQQ,SELL,-47.584,7.4732,regime/sleeve change
+2019-01-18,real-A-tbill,SPMO,BUY,99.95,33.2989,regime/sleeve change
+2019-04-05,real-A-tbill,SPMO,SELL,-50.025,36.2536,regime/sleeve change
+2019-04-05,real-A-tbill,TQQQ,BUY,49.975,7.2566,regime/sleeve change
+2019-05-22,real-A-tbill,SPMO,SELL,-51.974,36.3547,regime/sleeve change
+2019-05-22,real-A-tbill,TQQQ,SELL,-48.026,6.7242,regime/sleeve change
+2019-06-20,real-A-tbill,SPMO,BUY,99.95,38.1568,regime/sleeve change
+2019-07-05,real-A-tbill,SPMO,SELL,-50.025,37.9791,regime/sleeve change
+2019-07-05,real-A-tbill,TQQQ,BUY,49.975,7.7356,regime/sleeve change
+2019-08-08,real-A-tbill,SPMO,SELL,-51.801,37.1484,regime/sleeve change
+2019-08-08,real-A-tbill,TQQQ,SELL,-48.199,7.0403,regime/sleeve change
+2019-09-10,real-A-tbill,SPMO,BUY,99.95,37.4069,regime/sleeve change
+2019-09-24,real-A-tbill,SPMO,SELL,-50.025,37.7694,regime/sleeve change
+2019-09-24,real-A-tbill,TQQQ,BUY,49.975,7.6476,regime/sleeve change
+2019-10-02,real-A-tbill,SPMO,SELL,-51.729,37.0655,regime/sleeve change
+2019-10-02,real-A-tbill,TQQQ,SELL,-48.271,7.0035,regime/sleeve change
+2019-10-16,real-A-tbill,SPMO,BUY,99.95,37.1257,regime/sleeve change
+2019-10-30,real-A-tbill,SPMO,SELL,-50.025,37.3433,regime/sleeve change
+2019-10-30,real-A-tbill,TQQQ,BUY,49.975,8.1574,regime/sleeve change
+2019-12-27,real-A-tbill,SPMO,BUY,5.306,39.1431,drift > band
+2019-12-27,real-A-tbill,TQQQ,SELL,-5.312,10.5821,drift > band
+2020-02-20,real-A-tbill,SPMO,BUY,5.265,41.7516,drift > band
+2020-02-20,real-A-tbill,TQQQ,SELL,-5.27,13.9454,drift > band
+2020-02-26,real-A-tbill,SPMO,SELL,-5.355,39.3971,drift > band
+2020-02-26,real-A-tbill,TQQQ,BUY,5.35,10.6142,drift > band
+2020-02-28,real-A-tbill,SPMO,SELL,-54.834,36.6491,regime/sleeve change
+2020-02-28,real-A-tbill,TQQQ,SELL,-45.166,8.1331,regime/sleeve change
+2020-04-17,real-A-tbill,SPMO,BUY,99.95,37.708,regime/sleeve change
+2020-09-22,real-A-tbill,SPMO,SELL,-100.0,45.4115,regime/sleeve change
+2020-10-13,real-A-tbill,SPMO,BUY,99.95,49.0511,regime/sleeve change
+2020-11-02,real-A-tbill,SPMO,SELL,-100.0,45.587,regime/sleeve change
+2020-11-16,real-A-tbill,SPMO,BUY,99.95,47.8588,regime/sleeve change
+2021-03-05,real-A-tbill,SPMO,SELL,-100.0,47.491,regime/sleeve change
+2021-04-07,real-A-tbill,SPMO,BUY,99.95,51.7479,regime/sleeve change
+2021-04-21,real-A-tbill,SPMO,SELL,-50.025,52.8607,regime/sleeve change
+2021-04-21,real-A-tbill,TQQQ,BUY,49.975,24.9663,regime/sleeve change
+2021-05-13,real-A-tbill,SPMO,SELL,-52.254,49.9183,regime/sleeve change
+2021-05-13,real-A-tbill,TQQQ,SELL,-47.746,21.5423,regime/sleeve change
+2021-05-27,real-A-tbill,SPMO,BUY,99.95,52.1157,regime/sleeve change
+2021-06-11,real-A-tbill,SPMO,SELL,-50.025,52.9645,regime/sleeve change
+2021-06-11,real-A-tbill,TQQQ,BUY,49.975,25.7795,regime/sleeve change
+2021-09-02,real-A-tbill,SPMO,BUY,5.231,60.1634,drift > band
+2021-09-02,real-A-tbill,TQQQ,SELL,-5.236,36.1298,drift > band
+2021-09-23,real-A-tbill,SPMO,SELL,-52.029,59.6535,regime/sleeve change
+2021-09-23,real-A-tbill,TQQQ,SELL,-47.971,33.0292,regime/sleeve change
+2021-10-21,real-A-tbill,SPMO,BUY,99.95,60.305,regime/sleeve change
+2021-11-04,real-A-tbill,SPMO,SELL,-50.025,61.4286,regime/sleeve change
+2021-11-04,real-A-tbill,TQQQ,BUY,49.975,39.3349,regime/sleeve change
+2022-01-10,real-A-tbill,SPMO,SELL,-53.877,60.0092,regime/sleeve change
+2022-01-10,real-A-tbill,TQQQ,SELL,-46.123,32.896,regime/sleeve change
+2022-03-25,real-A-tbill,SPMO,BUY,99.95,58.2514,regime/sleeve change
+2022-04-13,real-A-tbill,SPMO,SELL,-100.0,56.8764,regime/sleeve change
+2022-07-22,real-A-tbill,SPMO,BUY,99.95,51.1741,regime/sleeve change
+2022-09-02,real-A-tbill,SPMO,SELL,-100.0,52.203,regime/sleeve change
+2022-10-14,real-A-tbill,SQQQ,BUY,49.988,1124.4281,regime/sleeve change
+2022-10-18,real-A-tbill,SQQQ,SELL,-48.115,1043.0358,regime/sleeve change
+2022-11-15,real-A-tbill,SPMO,BUY,99.95,55.3649,regime/sleeve change
+2022-12-20,real-A-tbill,SPMO,SELL,-100.0,53.6795,regime/sleeve change
+2023-01-17,real-A-tbill,SPMO,BUY,99.95,54.6422,regime/sleeve change
+2023-03-31,real-A-tbill,SPMO,SELL,-50.025,52.5532,regime/sleeve change
+2023-03-31,real-A-tbill,TQQQ,BUY,49.975,12.9817,regime/sleeve change
+2023-04-03,real-A-tbill,SPMO,SELL,-49.812,53.4738,regime/sleeve change
+2023-04-03,real-A-tbill,TQQQ,SELL,-50.188,13.3086,regime/sleeve change
+2023-04-18,real-A-tbill,SPMO,BUY,99.95,54.7239,regime/sleeve change
+2023-05-02,real-A-tbill,SPMO,SELL,-50.025,54.2685,regime/sleeve change
+2023-05-02,real-A-tbill,TQQQ,BUY,49.975,13.5298,regime/sleeve change
+2023-05-30,real-A-tbill,SPMO,BUY,7.532,51.681,drift > band
+2023-05-30,real-A-tbill,TQQQ,SELL,-7.54,17.458,drift > band
+2023-08-14,real-A-tbill,SPMO,SELL,-50.735,57.0963,regime/sleeve change
+2023-08-14,real-A-tbill,TQQQ,SELL,-49.265,18.7286,regime/sleeve change
+2023-09-01,real-A-tbill,SPMO,BUY,99.95,57.1256,regime/sleeve change
+2023-09-18,real-A-tbill,SPMO,SELL,-50.025,57.542,regime/sleeve change
+2023-09-18,real-A-tbill,TQQQ,BUY,49.975,19.018,regime/sleeve change
+2023-09-20,real-A-tbill,SPMO,SELL,-49.787,57.7475,regime/sleeve change
+2023-09-20,real-A-tbill,TQQQ,SELL,-50.213,19.2496,regime/sleeve change
+2023-10-13,real-A-tbill,SPMO,BUY,99.95,57.7671,regime/sleeve change
+2023-10-23,real-A-tbill,SPMO,SELL,-100.0,55.301,regime/sleeve change
+2023-11-08,real-A-tbill,SPMO,BUY,99.95,58.0215,regime/sleeve change
+2023-11-22,real-A-tbill,SPMO,SELL,-50.025,60.8888,regime/sleeve change
+2023-11-22,real-A-tbill,TQQQ,BUY,49.975,21.5729,regime/sleeve change
+2024-04-18,real-A-tbill,SPMO,SELL,-50.577,75.9429,regime/sleeve change
+2024-04-18,real-A-tbill,TQQQ,SELL,-49.423,26.293,regime/sleeve change
+2024-05-09,real-A-tbill,SPMO,BUY,99.95,77.8788,regime/sleeve change
+2024-05-23,real-A-tbill,SPMO,SELL,-50.025,80.9252,regime/sleeve change
+2024-05-23,real-A-tbill,TQQQ,BUY,49.975,32.4454,regime/sleeve change
+2024-07-29,real-A-tbill,SPMO,SELL,-50.838,83.7134,regime/sleeve change
+2024-07-29,real-A-tbill,TQQQ,SELL,-49.162,32.4569,regime/sleeve change
+2024-08-20,real-A-tbill,SPMO,BUY,99.95,87.903,regime/sleeve change
+2024-09-06,real-A-tbill,SPMO,SELL,-100.0,84.4412,regime/sleeve change
+2024-09-20,real-A-tbill,SPMO,BUY,99.95,89.0143,regime/sleeve change
+2024-10-21,real-A-tbill,SPMO,SELL,-50.025,92.5664,regime/sleeve change
+2024-10-21,real-A-tbill,TQQQ,BUY,49.975,36.389,regime/sleeve change
+2025-01-15,real-A-tbill,SPMO,SELL,-49.035,95.6926,regime/sleeve change
+2025-01-15,real-A-tbill,TQQQ,SELL,-50.965,39.098,regime/sleeve change
+2025-02-10,real-A-tbill,SPMO,BUY,99.95,101.028,regime/sleeve change
+2025-02-25,real-A-tbill,SPMO,SELL,-50.025,97.7933,regime/sleeve change
+2025-02-25,real-A-tbill,TQQQ,BUY,49.975,39.6009,regime/sleeve change
+2025-02-27,real-A-tbill,SPMO,SELL,-50.576,99.312,regime/sleeve change
+2025-02-27,real-A-tbill,TQQQ,SELL,-49.424,39.3002,regime/sleeve change
+2025-05-06,real-A-tbill,SPMO,BUY,99.95,94.9756,regime/sleeve change
+2025-06-27,real-A-tbill,SPMO,SELL,-50.025,110.3309,regime/sleeve change
+2025-06-27,real-A-tbill,TQQQ,BUY,49.975,40.1759,regime/sleeve change
+2025-10-09,real-A-tbill,SPMO,BUY,5.143,120.6987,drift > band
+2025-10-09,real-A-tbill,TQQQ,SELL,-5.149,54.036,drift > band
+2025-11-20,real-A-tbill,SPMO,SELL,-50.127,117.9916,regime/sleeve change
+2025-11-20,real-A-tbill,TQQQ,SELL,-49.873,52.5571,regime/sleeve change
+2025-12-05,real-A-tbill,SPMO,BUY,99.95,119.6178,regime/sleeve change
+2025-12-18,real-A-tbill,SPMO,SELL,-100.0,116.8909,regime/sleeve change
+2026-01-27,real-A-tbill,SPMO,BUY,99.95,118.5082,regime/sleeve change
+2026-02-06,real-A-tbill,SPMO,SELL,-100.0,117.0917,regime/sleeve change
+2026-04-13,real-A-tbill,SPMO,BUY,99.95,122.4421,regime/sleeve change
+2026-04-27,real-A-tbill,SPMO,SELL,-50.025,131.4236,regime/sleeve change
+2026-04-27,real-A-tbill,TQQQ,BUY,49.975,62.1465,regime/sleeve change
+2026-07-20,real-A-tbill,SPMO,SELL,-49.854,145.7722,regime/sleeve change
+2026-07-20,real-A-tbill,TQQQ,SELL,-50.146,69.3359,regime/sleeve change
+2026-08-12,real-A-tbill,SPMO,BUY,99.95,151.2333,regime/sleeve change
+2026-08-25,real-A-tbill,SPMO,SELL,-100.0,147.4695,regime/sleeve change
+2026-09-22,real-A-tbill,SPMO,BUY,99.95,151.26,regime/sleeve change
+2026-10-06,real-A-tbill,SPMO,SELL,-50.025,153.435,regime/sleeve change
+2026-10-06,real-A-tbill,TQQQ,BUY,49.975,84.54,regime/sleeve change
+2026-10-21,real-A-tbill,SPMO,SELL,-52.42,143.41,regime/sleeve change
+2026-10-21,real-A-tbill,TQQQ,SELL,-47.58,71.72,regime/sleeve change
+2015-10-14,real-B-tbill,SPMO,BUY,99.95,22.2028,initial
+2015-11-20,real-B-tbill,SPMO,SELL,-50.025,22.8991,regime/sleeve change
+2015-11-20,real-B-tbill,TQQQ,BUY,49.975,2.4112,regime/sleeve change
+2015-12-23,real-B-tbill,SPMO,SELL,-51.188,22.8201,regime/sleeve change
+2015-12-23,real-B-tbill,TQQQ,SELL,-48.812,2.2914,regime/sleeve change
+2016-03-04,real-B-tbill,SPMO,BUY,99.95,22.2983,regime/sleeve change
+2016-05-03,real-B-tbill,SPMO,SELL,-100.0,22.8493,regime/sleeve change
+2016-05-27,real-B-tbill,SPMO,BUY,99.95,23.0236,regime/sleeve change
+2016-06-16,real-B-tbill,SPMO,SELL,-100.0,22.9616,regime/sleeve change
+2016-07-06,real-B-tbill,SPMO,BUY,99.95,23.0344,regime/sleeve change
+2016-07-20,real-B-tbill,SPMO,SELL,-50.025,23.0344,regime/sleeve change
+2016-07-20,real-B-tbill,TQQQ,BUY,49.975,2.1868,regime/sleeve change
+2016-10-18,real-B-tbill,SPMO,SELL,-47.317,23.7115,regime/sleeve change
+2016-10-18,real-B-tbill,TQQQ,SELL,-52.683,2.5063,regime/sleeve change
+2016-11-25,real-B-tbill,SPMO,BUY,99.95,23.6732,regime/sleeve change
+2016-12-05,real-B-tbill,SPMO,SELL,-100.0,23.6696,regime/sleeve change
+2016-12-21,real-B-tbill,SPMO,BUY,99.95,24.5025,regime/sleeve change
+2017-01-06,real-B-tbill,SPMO,SELL,-50.025,24.462,regime/sleeve change
+2017-01-06,real-B-tbill,TQQQ,BUY,49.975,2.672,regime/sleeve change
+2017-03-16,real-B-tbill,SPMO,BUY,5.091,25.9253,drift > band
+2017-03-16,real-B-tbill,TQQQ,SELL,-5.096,3.4742,drift > band
+2017-06-05,real-B-tbill,SPMO,BUY,5.267,26.5298,drift > band
+2017-06-05,real-B-tbill,TQQQ,SELL,-5.272,4.3929,drift > band
+2017-07-05,real-B-tbill,SPMO,SELL,-53.891,26.7226,regime/sleeve change
+2017-07-05,real-B-tbill,TQQQ,SELL,-46.109,3.7859,regime/sleeve change
+2017-07-19,real-B-tbill,SPMO,BUY,99.95,27.3173,regime/sleeve change
+2017-08-02,real-B-tbill,SPMO,SELL,-50.025,27.7137,regime/sleeve change
+2017-08-02,real-B-tbill,TQQQ,BUY,49.975,4.4586,regime/sleeve change
+2017-08-22,real-B-tbill,SPMO,SELL,-51.135,27.2677,regime/sleeve change
+2017-08-22,real-B-tbill,TQQQ,SELL,-48.865,4.192,regime/sleeve change
+2017-09-14,real-B-tbill,SPMO,BUY,99.95,27.3173,regime/sleeve change
+2017-09-28,real-B-tbill,SPMO,SELL,-50.025,27.9702,regime/sleeve change
+2017-09-28,real-B-tbill,TQQQ,BUY,49.975,4.4,regime/sleeve change
+2018-01-09,real-B-tbill,SPMO,BUY,5.228,32.2459,drift > band
+2018-01-09,real-B-tbill,TQQQ,SELL,-5.233,6.2579,drift > band
+2018-02-12,real-B-tbill,SPMO,SELL,-52.395,31.5739,regime/sleeve change
+2018-02-12,real-B-tbill,TQQQ,SELL,-47.605,5.5675,regime/sleeve change
+2018-02-27,real-B-tbill,SPMO,BUY,99.95,33.9531,regime/sleeve change
+2018-03-13,real-B-tbill,SPMO,SELL,-50.025,34.5052,regime/sleeve change
+2018-03-13,real-B-tbill,TQQQ,BUY,49.975,7.336,regime/sleeve change
+2018-03-27,real-B-tbill,SPMO,SELL,-52.351,32.676,regime/sleeve change
+2018-03-27,real-B-tbill,TQQQ,SELL,-47.649,6.3232,regime/sleeve change
+2018-04-20,real-B-tbill,SPMO,BUY,99.95,33.1581,regime/sleeve change
+2018-04-25,real-B-tbill,SPMO,SELL,-100.0,32.112,regime/sleeve change
+2018-05-09,real-B-tbill,SPMO,BUY,99.95,33.2218,regime/sleeve change
+2018-05-23,real-B-tbill,SPMO,SELL,-50.025,33.6766,regime/sleeve change
+2018-05-23,real-B-tbill,TQQQ,BUY,49.975,6.2761,regime/sleeve change
+2018-08-28,real-B-tbill,SPMO,BUY,5.153,36.398,drift > band
+2018-08-28,real-B-tbill,TQQQ,SELL,-5.158,8.3429,drift > band
+2018-10-10,real-B-tbill,SPMO,SELL,-52.416,35.915,regime/sleeve change
+2018-10-10,real-B-tbill,TQQQ,SELL,-47.584,7.4732,regime/sleeve change
+2019-01-18,real-B-tbill,SPMO,BUY,99.95,33.2989,regime/sleeve change
+2019-04-05,real-B-tbill,SPMO,SELL,-50.025,36.2536,regime/sleeve change
+2019-04-05,real-B-tbill,TQQQ,BUY,49.975,7.2566,regime/sleeve change
+2019-05-22,real-B-tbill,SPMO,SELL,-51.974,36.3547,regime/sleeve change
+2019-05-22,real-B-tbill,TQQQ,SELL,-48.026,6.7242,regime/sleeve change
+2019-06-20,real-B-tbill,SPMO,BUY,99.95,38.1568,regime/sleeve change
+2019-07-05,real-B-tbill,SPMO,SELL,-50.025,37.9791,regime/sleeve change
+2019-07-05,real-B-tbill,TQQQ,BUY,49.975,7.7356,regime/sleeve change
+2019-08-08,real-B-tbill,SPMO,SELL,-51.801,37.1484,regime/sleeve change
+2019-08-08,real-B-tbill,TQQQ,SELL,-48.199,7.0403,regime/sleeve change
+2019-09-10,real-B-tbill,SPMO,BUY,99.95,37.4069,regime/sleeve change
+2019-09-24,real-B-tbill,SPMO,SELL,-50.025,37.7694,regime/sleeve change
+2019-09-24,real-B-tbill,TQQQ,BUY,49.975,7.6476,regime/sleeve change
+2019-10-02,real-B-tbill,SPMO,SELL,-51.729,37.0655,regime/sleeve change
+2019-10-02,real-B-tbill,TQQQ,SELL,-48.271,7.0035,regime/sleeve change
+2019-10-16,real-B-tbill,SPMO,BUY,99.95,37.1257,regime/sleeve change
+2019-10-30,real-B-tbill,SPMO,SELL,-50.025,37.3433,regime/sleeve change
+2019-10-30,real-B-tbill,TQQQ,BUY,49.975,8.1574,regime/sleeve change
+2019-12-27,real-B-tbill,SPMO,BUY,5.306,39.1431,drift > band
+2019-12-27,real-B-tbill,TQQQ,SELL,-5.312,10.5821,drift > band
+2020-02-20,real-B-tbill,SPMO,BUY,5.265,41.7516,drift > band
+2020-02-20,real-B-tbill,TQQQ,SELL,-5.27,13.9454,drift > band
+2020-02-26,real-B-tbill,SPMO,SELL,-5.355,39.3971,drift > band
+2020-02-26,real-B-tbill,TQQQ,BUY,5.35,10.6142,drift > band
+2020-02-28,real-B-tbill,SPMO,SELL,-54.834,36.6491,regime/sleeve change
+2020-02-28,real-B-tbill,TQQQ,SELL,-45.166,8.1331,regime/sleeve change
+2020-04-17,real-B-tbill,SPMO,BUY,99.95,37.708,regime/sleeve change
+2020-09-22,real-B-tbill,SPMO,SELL,-100.0,45.4115,regime/sleeve change
+2020-10-13,real-B-tbill,SPMO,BUY,99.95,49.0511,regime/sleeve change
+2020-11-02,real-B-tbill,SPMO,SELL,-100.0,45.587,regime/sleeve change
+2020-11-16,real-B-tbill,SPMO,BUY,99.95,47.8588,regime/sleeve change
+2021-03-05,real-B-tbill,SPMO,SELL,-100.0,47.491,regime/sleeve change
+2021-04-07,real-B-tbill,SPMO,BUY,99.95,51.7479,regime/sleeve change
+2021-04-21,real-B-tbill,SPMO,SELL,-50.025,52.8607,regime/sleeve change
+2021-04-21,real-B-tbill,TQQQ,BUY,49.975,24.9663,regime/sleeve change
+2021-05-13,real-B-tbill,SPMO,SELL,-52.254,49.9183,regime/sleeve change
+2021-05-13,real-B-tbill,TQQQ,SELL,-47.746,21.5423,regime/sleeve change
+2021-05-27,real-B-tbill,SPMO,BUY,99.95,52.1157,regime/sleeve change
+2021-06-11,real-B-tbill,SPMO,SELL,-50.025,52.9645,regime/sleeve change
+2021-06-11,real-B-tbill,TQQQ,BUY,49.975,25.7795,regime/sleeve change
+2021-09-02,real-B-tbill,SPMO,BUY,5.231,60.1634,drift > band
+2021-09-02,real-B-tbill,TQQQ,SELL,-5.236,36.1298,drift > band
+2021-09-23,real-B-tbill,SPMO,SELL,-52.029,59.6535,regime/sleeve change
+2021-09-23,real-B-tbill,TQQQ,SELL,-47.971,33.0292,regime/sleeve change
+2021-10-21,real-B-tbill,SPMO,BUY,99.95,60.305,regime/sleeve change
+2021-11-04,real-B-tbill,SPMO,SELL,-50.025,61.4286,regime/sleeve change
+2021-11-04,real-B-tbill,TQQQ,BUY,49.975,39.3349,regime/sleeve change
+2022-01-10,real-B-tbill,SPMO,SELL,-53.877,60.0092,regime/sleeve change
+2022-01-10,real-B-tbill,TQQQ,SELL,-46.123,32.896,regime/sleeve change
+2022-03-25,real-B-tbill,SPMO,BUY,99.95,58.2514,regime/sleeve change
+2022-04-13,real-B-tbill,SPMO,SELL,-100.0,56.8764,regime/sleeve change
+2022-07-22,real-B-tbill,SPMO,BUY,99.95,51.1741,regime/sleeve change
+2022-09-02,real-B-tbill,SPMO,SELL,-100.0,52.203,regime/sleeve change
+2022-10-14,real-B-tbill,SQQQ,BUY,49.988,1124.4281,regime/sleeve change
+2022-10-18,real-B-tbill,SQQQ,SELL,-48.115,1043.0358,regime/sleeve change
+2022-11-15,real-B-tbill,SPMO,BUY,99.95,55.3649,regime/sleeve change
+2022-12-20,real-B-tbill,SPMO,SELL,-100.0,53.6795,regime/sleeve change
+2023-01-17,real-B-tbill,SPMO,BUY,99.95,54.6422,regime/sleeve change
+2023-03-31,real-B-tbill,SPMO,SELL,-50.025,52.5532,regime/sleeve change
+2023-03-31,real-B-tbill,TQQQ,BUY,49.975,12.9817,regime/sleeve change
+2023-04-03,real-B-tbill,SPMO,SELL,-49.812,53.4738,regime/sleeve change
+2023-04-03,real-B-tbill,TQQQ,SELL,-50.188,13.3086,regime/sleeve change
+2023-04-18,real-B-tbill,SPMO,BUY,99.95,54.7239,regime/sleeve change
+2023-05-02,real-B-tbill,SPMO,SELL,-50.025,54.2685,regime/sleeve change
+2023-05-02,real-B-tbill,TQQQ,BUY,49.975,13.5298,regime/sleeve change
+2023-05-30,real-B-tbill,SPMO,BUY,7.532,51.681,drift > band
+2023-05-30,real-B-tbill,TQQQ,SELL,-7.54,17.458,drift > band
+2023-08-14,real-B-tbill,SPMO,SELL,-50.735,57.0963,regime/sleeve change
+2023-08-14,real-B-tbill,TQQQ,SELL,-49.265,18.7286,regime/sleeve change
+2023-09-01,real-B-tbill,SPMO,BUY,99.95,57.1256,regime/sleeve change
+2023-09-18,real-B-tbill,SPMO,SELL,-50.025,57.542,regime/sleeve change
+2023-09-18,real-B-tbill,TQQQ,BUY,49.975,19.018,regime/sleeve change
+2023-09-20,real-B-tbill,SPMO,SELL,-49.787,57.7475,regime/sleeve change
+2023-09-20,real-B-tbill,TQQQ,SELL,-50.213,19.2496,regime/sleeve change
+2023-10-13,real-B-tbill,SPMO,BUY,99.95,57.7671,regime/sleeve change
+2023-10-23,real-B-tbill,SPMO,SELL,-100.0,55.301,regime/sleeve change
+2023-11-08,real-B-tbill,SPMO,BUY,99.95,58.0215,regime/sleeve change
+2023-11-22,real-B-tbill,SPMO,SELL,-50.025,60.8888,regime/sleeve change
+2023-11-22,real-B-tbill,TQQQ,BUY,49.975,21.5729,regime/sleeve change
+2024-04-18,real-B-tbill,SPMO,SELL,-50.577,75.9429,regime/sleeve change
+2024-04-18,real-B-tbill,TQQQ,SELL,-49.423,26.293,regime/sleeve change
+2024-05-09,real-B-tbill,SPMO,BUY,99.95,77.8788,regime/sleeve change
+2024-05-23,real-B-tbill,SPMO,SELL,-50.025,80.9252,regime/sleeve change
+2024-05-23,real-B-tbill,TQQQ,BUY,49.975,32.4454,regime/sleeve change
+2024-07-29,real-B-tbill,SPMO,SELL,-50.838,83.7134,regime/sleeve change
+2024-07-29,real-B-tbill,TQQQ,SELL,-49.162,32.4569,regime/sleeve change
+2024-08-20,real-B-tbill,SPMO,BUY,99.95,87.903,regime/sleeve change
+2024-09-06,real-B-tbill,SPMO,SELL,-100.0,84.4412,regime/sleeve change
+2024-09-20,real-B-tbill,SPMO,BUY,99.95,89.0143,regime/sleeve change
+2024-10-21,real-B-tbill,SPMO,SELL,-50.025,92.5664,regime/sleeve change
+2024-10-21,real-B-tbill,TQQQ,BUY,49.975,36.389,regime/sleeve change
+2025-01-15,real-B-tbill,SPMO,SELL,-49.035,95.6926,regime/sleeve change
+2025-01-15,real-B-tbill,TQQQ,SELL,-50.965,39.098,regime/sleeve change
+2025-02-10,real-B-tbill,SPMO,BUY,99.95,101.028,regime/sleeve change
+2025-02-25,real-B-tbill,SPMO,SELL,-50.025,97.7933,regime/sleeve change
+2025-02-25,real-B-tbill,TQQQ,BUY,49.975,39.6009,regime/sleeve change
+2025-02-27,real-B-tbill,SPMO,SELL,-50.576,99.312,regime/sleeve change
+2025-02-27,real-B-tbill,TQQQ,SELL,-49.424,39.3002,regime/sleeve change
+2025-05-06,real-B-tbill,SPMO,BUY,99.95,94.9756,regime/sleeve change
+2025-06-27,real-B-tbill,SPMO,SELL,-50.025,110.3309,regime/sleeve change
+2025-06-27,real-B-tbill,TQQQ,BUY,49.975,40.1759,regime/sleeve change
+2025-10-09,real-B-tbill,SPMO,BUY,5.143,120.6987,drift > band
+2025-10-09,real-B-tbill,TQQQ,SELL,-5.149,54.036,drift > band
+2025-11-20,real-B-tbill,SPMO,SELL,-50.127,117.9916,regime/sleeve change
+2025-11-20,real-B-tbill,TQQQ,SELL,-49.873,52.5571,regime/sleeve change
+2025-12-05,real-B-tbill,SPMO,BUY,99.95,119.6178,regime/sleeve change
+2025-12-18,real-B-tbill,SPMO,SELL,-100.0,116.8909,regime/sleeve change
+2026-01-27,real-B-tbill,SPMO,BUY,99.95,118.5082,regime/sleeve change
+2026-02-06,real-B-tbill,SPMO,SELL,-100.0,117.0917,regime/sleeve change
+2026-04-13,real-B-tbill,SPMO,BUY,99.95,122.4421,regime/sleeve change
+2026-04-27,real-B-tbill,SPMO,SELL,-50.025,131.4236,regime/sleeve change
+2026-04-27,real-B-tbill,TQQQ,BUY,49.975,62.1465,regime/sleeve change
+2026-07-20,real-B-tbill,SPMO,SELL,-49.854,145.7722,regime/sleeve change
+2026-07-20,real-B-tbill,TQQQ,SELL,-50.146,69.3359,regime/sleeve change
+2026-08-12,real-B-tbill,SPMO,BUY,99.95,151.2333,regime/sleeve change
+2026-08-25,real-B-tbill,SPMO,SELL,-100.0,147.4695,regime/sleeve change
+2026-09-22,real-B-tbill,SPMO,BUY,99.95,151.26,regime/sleeve change
+2026-10-06,real-B-tbill,SPMO,SELL,-50.025,153.435,regime/sleeve change
+2026-10-06,real-B-tbill,TQQQ,BUY,49.975,84.54,regime/sleeve change
+2026-10-21,real-B-tbill,SPMO,SELL,-52.42,143.41,regime/sleeve change
+2026-10-21,real-B-tbill,TQQQ,SELL,-47.58,71.72,regime/sleeve change

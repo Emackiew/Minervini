@@ -1,0 +1,25 @@
+<h2 style="margin-top:4px;border:none">Verdict in plain English</h2>
+<p><b>v2 is a clear improvement on v1 in all three test sets, but by the pre-registered rules it does not fully pass.</b> It meets the return-per-drawdown and max-drawdown criteria everywhere. It switches state about 8–9 times a year against a limit of 4. On the 2015+ QQQ run, the simple 200D rule beats it on Calmar.</p>
+<table>
+<thead><tr><th>CAGR / max drawdown</th><th>v2</th><th>v1 (no SQQQ)</th><th>Simple 200D rule</th><th>Buy &amp; hold index</th><th>Always-on 50/50</th></tr></thead>
+<tbody>
+<tr><td><b>S&amp;P 500 1994→ (main, out-of-sample)</b></td><td><b>10.9% / −36%</b></td><td>8.0% / −34%</td><td>16.1% / −70%</td><td>10.5% / −55%</td><td>14.1% / −88%</td></tr>
+<tr><td>QQQ 2000→ (synthetic)</td><td><b>9.4% / −39%</b></td><td>4.7% / −42%</td><td>12.6% / −93%</td><td>8.0% / −83%</td><td>7.7% / −97%</td></tr>
+<tr><td>QQQ 2015→ (real ETFs)</td><td><b>17.0% / −35%</b></td><td>14.1% / −32%</td><td>34.8% / −58%</td><td>18.2% / −35%</td><td>27.5% / −57%</td></tr>
+</tbody></table>
+<p><b>What worked.</b></p>
+<ul>
+<li><b>The slow cash exit.</b> v2 moves to cash only when price is 3% below the 200D, which happens about 0.6 times a year. That one change makes v2 a compounder rather than a laggard. It earns index-like or better returns with roughly a third less drawdown than buy-and-hold, and avoids the −70% to −93% drawdowns of always-on and simple-200D leverage.</li>
+<li><b>Out-of-sample stability.</b> On the S&amp;P test, all 81 sensitivity combinations beat both the always-on 50/50 and the simple 200D rule on Calmar, and all kept drawdown inside −40%.</li>
+<li><b>Data quality.</b> Synthetic 3× SPY tracks real UPRO with 3% tracking error and overstates it by about 1.6 points a year. That is the same bias as the synthetic TQQQ.</li>
+</ul>
+<p><b>What didn't.</b></p>
+<ul>
+<li><b>Too many switches.</b> TQQQ turns on and off about 4 times a year each way. About 60% of the exits are 50D breaks and 40% are VIX-curve stress. No sensitivity combination got under 4 switches a year (range 5.4–12.5), so the churn is structural, not a parameter problem. Only the TQQQ slice trades, because the SPMO core stays held, but that is still about 130 position episodes in 11 years and about 40 loss exits that were re-bought within 30 days. <b>That is worse than v1 for wash sales</b>, and it matters a lot in a taxable account.</li>
+<li><b>Short selloffs hurt more than in v1.</b> v2 stays fully invested in SPMO through dips that v1 sat out in cash. Comparing v2 with v1 on QQQ: Q4 2018 −14% vs −7%, the 2025 drawdown −14% vs −3%, Oct–Nov 2026 −17% vs −9%. That is the deliberate trade-off for not selling near short-term lows, and over the full history it paid off.</li>
+<li><b>Fast crashes are still not solved.</b> In Feb–Mar 2020 both v1 and v2 lost about 27%. The stress trigger takes TQQQ off immediately, but the 100% SPMO that remains still takes the hit.</li>
+<li><b>2015–2026 rewarded raw leverage.</b> The simple 200D rule made 34.8% a year on real TQQQ since 2015, at the cost of a −58% drawdown. That decade suited it unusually well. Over 2000→ the same rule hit −93%.</li>
+</ul>
+<p><b>Honest read.</b> Judged on its main test, v2 is the first version that does what the strategy is meant to do: index-plus returns with a capped drawdown. The weak spot is the TQQQ on/off trading. A v3 that only trims TQQQ on a 50D break, or checks weekly instead of daily, is the obvious next idea. But it would be designed after seeing these results, and we have now used up the S&amp;P history as a holdout. Any v3 would need a fresh test, such as an international index or a few months of forward paper-tracking, before it could be trusted.</p>
+<p><b>Today (Dec 10, 2026 close):</b> v2 has been in <b>Cash since Nov 18</b>. QQQ is at 632.60, which is 7.8% below its 200D (685.95) and below the 3% cash line. The VIX curve is inverted (1.016), and 20-day realized vol is 41%, so TQQQ would only be 20% even in the Leveraged state. To get back to Unleveraged, QQQ needs 3 closes above 685.95 (the 10-day minimum in Cash is already met). Leveraged then needs another 10 days, QQQ above its 50D (690.73), and the VIX curve back below 1.0 for 3 closes.</p>
+<p class="small">Research for Evan to judge, not a recommendation. These results don't include taxes. LS-DCA runs as a separate account and is not part of this test.</p>

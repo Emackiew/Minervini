@@ -1,0 +1,613 @@
+date,run,ticker,side,notional_pct_of_equity,fill_price_adj_open,reason
+1994-01-03,v2-spx_oos,CORE,BUY,49.975,26.1484,initial
+1994-01-03,v2-spx_oos,LEV,BUY,49.975,117.7758,initial
+1994-03-01,v2-spx_oos,CORE,BUY,49.783,26.2712,scheduled
+1994-03-01,v2-spx_oos,LEV,SELL,-49.832,117.5385,scheduled
+1994-04-05,v2-spx_oos,CORE,SELL,-100.0,25.0292,scheduled
+1994-06-17,v2-spx_oos,CORE,BUY,99.95,26.2245,scheduled
+1994-06-29,v2-spx_oos,CORE,SELL,-100.0,25.3812,scheduled
+1994-08-17,v2-spx_oos,CORE,BUY,99.95,26.5352,scheduled
+1994-08-31,v2-spx_oos,CORE,SELL,-50.025,27.1034,scheduled
+1994-08-31,v2-spx_oos,LEV,BUY,49.975,121.4502,scheduled
+1994-09-23,v2-spx_oos,CORE,BUY,48.303,26.3394,scheduled
+1994-09-23,v2-spx_oos,LEV,SELL,-48.351,110.4908,scheduled
+1994-10-14,v2-spx_oos,CORE,SELL,-50.025,26.8663,scheduled
+1994-10-14,v2-spx_oos,LEV,BUY,49.975,116.2683,scheduled
+1994-10-26,v2-spx_oos,CORE,BUY,49.198,26.518,scheduled
+1994-10-26,v2-spx_oos,LEV,SELL,-49.248,111.3584,scheduled
+1994-11-17,v2-spx_oos,CORE,SELL,-50.025,26.7949,scheduled
+1994-11-17,v2-spx_oos,LEV,BUY,49.975,113.7033,scheduled
+1994-11-22,v2-spx_oos,CORE,BUY,48.774,26.1965,scheduled
+1994-11-22,v2-spx_oos,LEV,SELL,-48.823,106.0518,scheduled
+1995-01-12,v2-spx_oos,CORE,SELL,-50.025,26.5764,scheduled
+1995-01-12,v2-spx_oos,LEV,BUY,49.975,108.4888,scheduled
+1995-05-04,v2-spx_oos,CORE,BUY,5.471,30.3228,drift > band
+1995-05-04,v2-spx_oos,LEV,SELL,-5.477,154.2181,drift > band
+1995-10-20,v2-spx_oos,CORE,BUY,5.0,34.6453,drift > band
+1995-10-20,v2-spx_oos,LEV,SELL,-5.005,215.3788,drift > band
+1996-01-15,v2-spx_oos,CORE,BUY,50.331,35.5134,scheduled
+1996-01-15,v2-spx_oos,LEV,SELL,-50.382,224.1714,scheduled
+1996-01-29,v2-spx_oos,CORE,SELL,-50.025,36.6555,scheduled
+1996-01-29,v2-spx_oos,LEV,BUY,49.975,245.1776,scheduled
+1996-03-19,v2-spx_oos,CORE,BUY,7.486,39.0385,drift > band
+1996-03-19,v2-spx_oos,LEV,SELL,-7.493,288.487,drift > band
+1996-03-20,v2-spx_oos,CORE,SELL,-5.316,38.7979,drift > band
+1996-03-20,v2-spx_oos,LEV,BUY,5.31,283.1051,drift > band
+1996-04-11,v2-spx_oos,CORE,BUY,47.874,37.3918,scheduled
+1996-04-11,v2-spx_oos,LEV,SELL,-47.922,251.0659,scheduled
+1996-04-25,v2-spx_oos,CORE,SELL,-50.025,38.5667,scheduled
+1996-04-25,v2-spx_oos,LEV,BUY,49.975,274.0578,scheduled
+1996-05-07,v2-spx_oos,CORE,BUY,49.15,38.0394,scheduled
+1996-05-07,v2-spx_oos,LEV,SELL,-49.2,261.7928,scheduled
+1996-05-21,v2-spx_oos,CORE,SELL,-50.025,40.1116,scheduled
+1996-05-21,v2-spx_oos,LEV,BUY,49.975,305.0933,scheduled
+1996-07-10,v2-spx_oos,CORE,BUY,48.076,39.0221,scheduled
+1996-07-10,v2-spx_oos,LEV,SELL,-48.124,275.3437,scheduled
+1996-08-07,v2-spx_oos,CORE,SELL,-45.025,39.6545,scheduled
+1996-08-07,v2-spx_oos,LEV,BUY,44.98,283.7092,scheduled
+1996-08-09,v2-spx_oos,CORE,SELL,-4.99,39.6824,drift > band
+1996-08-09,v2-spx_oos,LEV,BUY,4.985,284.0544,drift > band
+1996-11-25,v2-spx_oos,CORE,BUY,5.247,45.0185,drift > band
+1996-11-25,v2-spx_oos,LEV,SELL,-5.252,397.8582,drift > band
+1997-03-24,v2-spx_oos,CORE,BUY,51.091,47.3743,scheduled
+1997-03-24,v2-spx_oos,LEV,SELL,-51.142,438.2454,scheduled
+1997-05-02,v2-spx_oos,CORE,SELL,-45.025,48.4493,scheduled
+1997-05-02,v2-spx_oos,LEV,BUY,44.98,455.143,scheduled
+1997-05-06,v2-spx_oos,CORE,BUY,6.547,50.0712,drift > band
+1997-05-06,v2-spx_oos,LEV,SELL,-6.553,500.7016,drift > band
+1997-05-12,v2-spx_oos,CORE,SELL,-5.105,50.0523,drift > band
+1997-05-12,v2-spx_oos,LEV,BUY,5.1,498.3784,drift > band
+1997-08-29,v2-spx_oos,CORE,BUY,47.752,54.6017,scheduled
+1997-08-29,v2-spx_oos,LEV,SELL,-47.8,608.4812,scheduled
+1997-09-19,v2-spx_oos,CORE,SELL,-45.025,57.5574,scheduled
+1997-09-19,v2-spx_oos,LEV,BUY,44.98,703.3445,scheduled
+1997-09-25,v2-spx_oos,CORE,SELL,-5.267,57.3103,drift > band
+1997-09-25,v2-spx_oos,LEV,BUY,5.261,692.8926,drift > band
+1997-10-28,v2-spx_oos,CORE,BUY,13.506,51.3056,drift > band
+1997-10-28,v2-spx_oos,LEV,SELL,-13.519,477.8686,drift > band
+1997-10-29,v2-spx_oos,CORE,BUY,33.837,56.2462,scheduled
+1997-10-29,v2-spx_oos,LEV,SELL,-33.871,626.1102,scheduled
+1997-11-24,v2-spx_oos,CORE,SELL,-25.019,58.3744,scheduled
+1997-11-24,v2-spx_oos,LEV,BUY,24.994,687.7648,scheduled
+1997-11-25,v2-spx_oos,CORE,SELL,-5.177,58.1464,drift > band
+1997-11-25,v2-spx_oos,LEV,BUY,5.172,678.7584,drift > band
+1997-11-26,v2-spx_oos,CORE,SELL,-14.908,58.2984,drift > band
+1997-11-26,v2-spx_oos,LEV,BUY,14.893,683.7804,drift > band
+1997-12-01,v2-spx_oos,CORE,SELL,-4.847,58.5074,drift > band
+1997-12-01,v2-spx_oos,LEV,BUY,4.843,690.5433,drift > band
+1997-12-29,v2-spx_oos,CORE,BUY,48.936,57.7482,scheduled
+1997-12-29,v2-spx_oos,LEV,SELL,-48.985,654.4628,scheduled
+1998-01-22,v2-spx_oos,CORE,SELL,-40.024,58.7021,scheduled
+1998-01-22,v2-spx_oos,LEV,BUY,39.984,675.6298,scheduled
+1998-01-26,v2-spx_oos,CORE,SELL,-4.917,58.8356,drift > band
+1998-01-26,v2-spx_oos,LEV,BUY,4.912,679.5793,drift > band
+1998-05-29,v2-spx_oos,CORE,BUY,50.636,67.7292,scheduled
+1998-05-29,v2-spx_oos,LEV,SELL,-50.687,982.7747,scheduled
+1998-06-26,v2-spx_oos,CORE,SELL,-45.025,69.5953,scheduled
+1998-06-26,v2-spx_oos,LEV,BUY,44.98,1046.642,scheduled
+1998-07-29,v2-spx_oos,CORE,SELL,-5.188,69.8448,drift > band
+1998-07-29,v2-spx_oos,LEV,BUY,5.183,1042.5455,drift > band
+1998-08-05,v2-spx_oos,CORE,BUY,47.109,66.294,scheduled
+1998-08-05,v2-spx_oos,LEV,SELL,-47.156,883.0373,scheduled
+1998-09-03,v2-spx_oos,CORE,SELL,-100.0,59.9602,scheduled
+1998-11-03,v2-spx_oos,CORE,BUY,99.95,68.7818,scheduled
+1998-11-17,v2-spx_oos,CORE,SELL,-50.025,70.053,scheduled
+1998-11-17,v2-spx_oos,LEV,BUY,49.975,928.978,scheduled
+1998-12-11,v2-spx_oos,CORE,BUY,5.817,71.7672,drift > band
+1998-12-11,v2-spx_oos,LEV,SELL,-5.823,983.4451,drift > band
+1998-12-18,v2-spx_oos,CORE,BUY,5.774,73.1652,drift > band
+1998-12-18,v2-spx_oos,LEV,SELL,-5.78,1034.5659,drift > band
+1998-12-22,v2-spx_oos,CORE,BUY,5.808,74.4599,drift > band
+1998-12-22,v2-spx_oos,LEV,SELL,-5.814,1088.9916,drift > band
+1999-01-05,v2-spx_oos,CORE,SELL,-9.177,76.0253,drift > band
+1999-01-05,v2-spx_oos,LEV,BUY,9.167,1152.9002,drift > band
+1999-01-13,v2-spx_oos,CORE,BUY,3.749,74.4599,drift > band
+1999-01-13,v2-spx_oos,LEV,SELL,-3.753,1073.4723,drift > band
+1999-01-14,v2-spx_oos,CORE,SELL,-8.669,76.4504,drift > band
+1999-01-14,v2-spx_oos,LEV,BUY,8.661,1164.8768,drift > band
+1999-01-19,v2-spx_oos,CORE,BUY,5.574,77.4844,drift > band
+1999-01-19,v2-spx_oos,LEV,SELL,-5.58,1208.2257,drift > band
+1999-01-27,v2-spx_oos,CORE,BUY,5.274,78.151,drift > band
+1999-01-27,v2-spx_oos,LEV,SELL,-5.279,1232.338,drift > band
+1999-02-05,v2-spx_oos,CORE,SELL,-5.403,77.7066,drift > band
+1999-02-05,v2-spx_oos,LEV,BUY,5.398,1205.0271,drift > band
+1999-02-22,v2-spx_oos,CORE,SELL,-5.69,76.9529,drift > band
+1999-02-22,v2-spx_oos,LEV,BUY,5.684,1160.6323,drift > band
+1999-02-23,v2-spx_oos,CORE,BUY,6.19,78.9047,drift > band
+1999-02-23,v2-spx_oos,LEV,SELL,-6.196,1248.2756,drift > band
+1999-03-02,v2-spx_oos,CORE,SELL,-6.299,76.9916,drift > band
+1999-03-02,v2-spx_oos,LEV,BUY,6.293,1155.7133,drift > band
+1999-03-03,v2-spx_oos,CORE,BUY,49.368,76.1219,scheduled
+1999-03-03,v2-spx_oos,LEV,SELL,-49.417,1116.3241,scheduled
+1999-03-17,v2-spx_oos,CORE,SELL,-50.025,80.8179,scheduled
+1999-03-17,v2-spx_oos,LEV,BUY,49.975,1326.3774,scheduled
+1999-03-30,v2-spx_oos,CORE,BUY,4.562,80.549,drift > band
+1999-03-30,v2-spx_oos,LEV,SELL,-4.567,1299.1344,drift > band
+1999-04-06,v2-spx_oos,CORE,BUY,5.751,81.9438,drift > band
+1999-04-06,v2-spx_oos,LEV,SELL,-5.757,1362.4716,drift > band
+1999-04-20,v2-spx_oos,CORE,SELL,-6.032,80.4716,drift > band
+1999-04-20,v2-spx_oos,LEV,BUY,6.026,1281.6146,drift > band
+1999-04-21,v2-spx_oos,CORE,BUY,5.452,81.2464,drift > band
+1999-04-21,v2-spx_oos,LEV,SELL,-5.457,1317.9429,drift > band
+1999-04-28,v2-spx_oos,CORE,SELL,-8.174,84.5784,drift > band
+1999-04-28,v2-spx_oos,LEV,BUY,8.166,1479.9113,drift > band
+1999-05-27,v2-spx_oos,CORE,BUY,47.067,80.4909,scheduled
+1999-05-27,v2-spx_oos,LEV,SELL,-47.114,1254.6953,scheduled
+1999-06-21,v2-spx_oos,CORE,SELL,-50.025,83.6096,scheduled
+1999-06-21,v2-spx_oos,LEV,BUY,49.975,1391.0774,scheduled
+1999-06-28,v2-spx_oos,CORE,BUY,49.219,82.5021,scheduled
+1999-06-28,v2-spx_oos,LEV,SELL,-49.268,1333.0428,scheduled
+1999-07-13,v2-spx_oos,CORE,SELL,-50.025,86.6602,scheduled
+1999-07-13,v2-spx_oos,LEV,BUY,49.975,1535.5789,scheduled
+1999-08-03,v2-spx_oos,CORE,BUY,47.635,83.1433,scheduled
+1999-08-03,v2-spx_oos,LEV,SELL,-47.682,1342.7328,scheduled
+1999-08-26,v2-spx_oos,CORE,SELL,-50.025,85.9801,scheduled
+1999-08-26,v2-spx_oos,LEV,BUY,49.975,1466.2276,scheduled
+1999-09-01,v2-spx_oos,CORE,BUY,47.886,82.6575,scheduled
+1999-09-01,v2-spx_oos,LEV,SELL,-47.934,1297.6772,scheduled
+1999-10-20,v2-spx_oos,CORE,SELL,-100.0,79.6558,scheduled
+1999-11-03,v2-spx_oos,CORE,BUY,99.95,84.7999,scheduled
+1999-11-17,v2-spx_oos,CORE,SELL,-50.025,88.6969,scheduled
+1999-11-17,v2-spx_oos,LEV,BUY,49.975,1528.5055,scheduled
+2000-01-07,v2-spx_oos,CORE,BUY,48.693,87.7036,scheduled
+2000-01-07,v2-spx_oos,LEV,SELL,-48.742,1437.1741,scheduled
+2000-01-24,v2-spx_oos,CORE,SELL,-30.021,91.0437,scheduled
+2000-01-24,v2-spx_oos,LEV,BUY,29.991,1583.0936,scheduled
+2000-01-27,v2-spx_oos,CORE,BUY,28.776,88.6607,scheduled
+2000-01-27,v2-spx_oos,LEV,SELL,-28.805,1455.3823,scheduled
+2000-03-21,v2-spx_oos,CORE,SELL,-35.023,91.1968,scheduled
+2000-03-21,v2-spx_oos,LEV,BUY,34.988,1511.4992,scheduled
+2000-04-13,v2-spx_oos,CORE,SELL,-4.757,92.4109,drift > band
+2000-04-13,v2-spx_oos,LEV,BUY,4.752,1548.2647,drift > band
+2000-04-14,v2-spx_oos,CORE,SELL,-11.629,89.3756,drift > band
+2000-04-14,v2-spx_oos,LEV,BUY,11.617,1398.8298,drift > band
+2000-04-17,v2-spx_oos,CORE,BUY,12.022,84.7149,drift > band
+2000-04-17,v2-spx_oos,LEV,SELL,-12.034,1177.1711,drift > band
+2000-04-18,v2-spx_oos,CORE,BUY,6.704,88.0831,drift > band
+2000-04-18,v2-spx_oos,LEV,SELL,-6.711,1318.3778,drift > band
+2000-04-26,v2-spx_oos,CORE,BUY,6.984,92.7243,drift > band
+2000-04-26,v2-spx_oos,LEV,SELL,-6.991,1523.173,drift > band
+2000-05-05,v2-spx_oos,CORE,BUY,23.089,88.3965,scheduled
+2000-05-05,v2-spx_oos,LEV,SELL,-23.112,1309.4284,scheduled
+2000-06-06,v2-spx_oos,CORE,SELL,-40.024,91.8822,scheduled
+2000-06-06,v2-spx_oos,LEV,BUY,39.984,1434.8475,scheduled
+2000-06-12,v2-spx_oos,CORE,SELL,-4.944,92.0976,drift > band
+2000-06-12,v2-spx_oos,LEV,BUY,4.939,1441.7511,drift > band
+2000-06-23,v2-spx_oos,CORE,SELL,-5.457,91.5882,drift > band
+2000-06-23,v2-spx_oos,LEV,BUY,5.451,1407.6933,drift > band
+2000-07-31,v2-spx_oos,CORE,BUY,48.425,89.7823,scheduled
+2000-07-31,v2-spx_oos,LEV,SELL,-48.473,1298.1509,scheduled
+2000-08-16,v2-spx_oos,CORE,SELL,-50.025,93.7866,scheduled
+2000-08-16,v2-spx_oos,LEV,BUY,49.975,1468.1498,scheduled
+2000-09-20,v2-spx_oos,CORE,BUY,48.422,91.7396,scheduled
+2000-09-20,v2-spx_oos,LEV,SELL,-48.471,1350.8573,scheduled
+2000-10-12,v2-spx_oos,CORE,SELL,-100.0,86.4462,scheduled
+2002-03-11,v2-spx_oos,CORE,BUY,99.95,74.7757,scheduled
+2002-03-25,v2-spx_oos,CORE,SELL,-50.025,73.8352,scheduled
+2002-03-25,v2-spx_oos,LEV,BUY,49.975,499.8056,scheduled
+2002-04-08,v2-spx_oos,CORE,BUY,48.213,71.4166,scheduled
+2002-04-08,v2-spx_oos,LEV,SELL,-48.262,450.9479,scheduled
+2002-04-29,v2-spx_oos,CORE,SELL,-100.0,69.2417,scheduled
+2003-04-23,v2-spx_oos,CORE,BUY,99.95,59.7795,scheduled
+2003-05-07,v2-spx_oos,CORE,SELL,-50.025,60.954,scheduled
+2003-05-07,v2-spx_oos,LEV,BUY,49.975,213.2578,scheduled
+2003-08-06,v2-spx_oos,CORE,BUY,51.206,63.3155,scheduled
+2003-08-06,v2-spx_oos,LEV,SELL,-51.257,232.9487,scheduled
+2003-08-20,v2-spx_oos,CORE,SELL,-50.025,65.6728,scheduled
+2003-08-20,v2-spx_oos,LEV,BUY,49.975,259.3564,scheduled
+2004-01-02,v2-spx_oos,CORE,BUY,5.212,73.7986,drift > band
+2004-01-02,v2-spx_oos,LEV,SELL,-5.217,359.3123,drift > band
+2004-03-15,v2-spx_oos,CORE,BUY,49.879,74.1486,scheduled
+2004-03-15,v2-spx_oos,LEV,SELL,-49.929,359.9881,scheduled
+2004-04-07,v2-spx_oos,CORE,SELL,-50.025,76.1847,scheduled
+2004-04-07,v2-spx_oos,LEV,BUY,49.975,388.3599,scheduled
+2004-04-16,v2-spx_oos,CORE,BUY,49.227,75.1442,scheduled
+2004-04-16,v2-spx_oos,LEV,SELL,-49.276,372.126,scheduled
+2004-06-01,v2-spx_oos,CORE,SELL,-50.025,74.5345,scheduled
+2004-06-01,v2-spx_oos,LEV,BUY,49.975,359.653,scheduled
+2004-07-09,v2-spx_oos,CORE,BUY,49.626,74.3143,scheduled
+2004-07-09,v2-spx_oos,LEV,SELL,-49.675,353.965,scheduled
+2004-09-08,v2-spx_oos,CORE,SELL,-50.025,74.913,scheduled
+2004-09-08,v2-spx_oos,LEV,BUY,49.975,357.868,scheduled
+2004-10-22,v2-spx_oos,CORE,BUY,49.284,74.2697,scheduled
+2004-10-22,v2-spx_oos,LEV,SELL,-49.333,345.4597,scheduled
+2004-11-05,v2-spx_oos,CORE,SELL,-50.025,78.1839,scheduled
+2004-11-05,v2-spx_oos,LEV,BUY,49.975,401.2357,scheduled
+2005-01-14,v2-spx_oos,CORE,BUY,50.376,79.4052,scheduled
+2005-01-14,v2-spx_oos,LEV,SELL,-50.427,414.5208,scheduled
+2005-02-09,v2-spx_oos,CORE,SELL,-50.025,81.0543,scheduled
+2005-02-09,v2-spx_oos,LEV,BUY,49.975,438.4957,scheduled
+2005-03-21,v2-spx_oos,CORE,BUY,49.173,80.2172,scheduled
+2005-03-21,v2-spx_oos,LEV,SELL,-49.222,420.6646,scheduled
+2005-05-20,v2-spx_oos,CORE,SELL,-50.025,80.6429,scheduled
+2005-05-20,v2-spx_oos,LEV,BUY,49.975,419.0356,scheduled
+2005-08-29,v2-spx_oos,CORE,BUY,49.966,81.6943,scheduled
+2005-08-29,v2-spx_oos,LEV,SELL,-50.016,424.7684,scheduled
+2005-09-13,v2-spx_oos,CORE,SELL,-50.025,84.2182,scheduled
+2005-09-13,v2-spx_oos,LEV,BUY,49.975,463.2983,scheduled
+2005-09-23,v2-spx_oos,CORE,BUY,48.903,82.6076,scheduled
+2005-09-23,v2-spx_oos,LEV,SELL,-48.952,435.7799,scheduled
+2005-11-07,v2-spx_oos,CORE,SELL,-50.025,83.3775,scheduled
+2005-11-07,v2-spx_oos,LEV,BUY,49.975,440.7863,scheduled
+2006-02-07,v2-spx_oos,CORE,BUY,51.126,86.5662,scheduled
+2006-02-07,v2-spx_oos,LEV,SELL,-51.177,479.7111,scheduled
+2006-02-22,v2-spx_oos,CORE,SELL,-50.025,88.2033,scheduled
+2006-02-22,v2-spx_oos,LEV,BUY,49.975,504.9493,scheduled
+2006-04-17,v2-spx_oos,CORE,BUY,49.737,88.5953,scheduled
+2006-04-17,v2-spx_oos,LEV,SELL,-49.787,502.8855,scheduled
+2006-05-01,v2-spx_oos,CORE,SELL,-50.025,90.4108,scheduled
+2006-05-01,v2-spx_oos,LEV,BUY,49.975,531.8244,scheduled
+2006-05-17,v2-spx_oos,CORE,BUY,48.708,88.4853,scheduled
+2006-05-17,v2-spx_oos,LEV,SELL,-48.756,495.2352,scheduled
+2006-08-01,v2-spx_oos,CORE,SELL,-50.025,87.9577,scheduled
+2006-08-01,v2-spx_oos,LEV,BUY,49.975,469.7154,scheduled
+2007-01-25,v2-spx_oos,CORE,BUY,5.108,100.3617,drift > band
+2007-01-25,v2-spx_oos,LEV,SELL,-5.114,658.0006,drift > band
+2007-02-28,v2-spx_oos,CORE,BUY,48.315,97.9409,scheduled
+2007-02-28,v2-spx_oos,LEV,SELL,-48.364,601.434,scheduled
+2007-03-26,v2-spx_oos,CORE,SELL,-45.025,100.5076,scheduled
+2007-03-26,v2-spx_oos,LEV,BUY,44.98,641.9284,scheduled
+2007-03-28,v2-spx_oos,CORE,SELL,-5.497,99.5551,drift > band
+2007-03-28,v2-spx_oos,LEV,BUY,5.492,623.2526,drift > band
+2007-04-02,v2-spx_oos,CORE,BUY,49.923,99.5691,scheduled
+2007-04-02,v2-spx_oos,LEV,SELL,-49.973,622.657,scheduled
+2007-04-17,v2-spx_oos,CORE,SELL,-50.025,102.938,scheduled
+2007-04-17,v2-spx_oos,LEV,BUY,49.975,684.5762,scheduled
+2007-04-25,v2-spx_oos,CORE,BUY,50.473,104.1707,scheduled
+2007-04-25,v2-spx_oos,LEV,SELL,-50.523,707.4221,scheduled
+2007-05-09,v2-spx_oos,CORE,SELL,-50.025,105.5085,scheduled
+2007-05-09,v2-spx_oos,LEV,BUY,49.975,731.5093,scheduled
+2007-06-08,v2-spx_oos,CORE,BUY,49.307,104.766,scheduled
+2007-06-08,v2-spx_oos,LEV,SELL,-49.356,707.8868,scheduled
+2007-06-22,v2-spx_oos,CORE,SELL,-50.025,106.5823,scheduled
+2007-06-22,v2-spx_oos,LEV,BUY,49.975,740.601,scheduled
+2007-06-26,v2-spx_oos,CORE,BUY,49.488,105.6608,scheduled
+2007-06-26,v2-spx_oos,LEV,SELL,-49.537,720.7282,scheduled
+2007-07-16,v2-spx_oos,CORE,SELL,-50.025,109.0232,scheduled
+2007-07-16,v2-spx_oos,LEV,BUY,49.975,785.3547,scheduled
+2007-07-25,v2-spx_oos,CORE,BUY,48.874,106.934,scheduled
+2007-07-25,v2-spx_oos,LEV,SELL,-48.923,737.8325,scheduled
+2007-09-21,v2-spx_oos,CORE,SELL,-50.025,107.9289,scheduled
+2007-09-21,v2-spx_oos,LEV,BUY,49.975,730.6982,scheduled
+2007-10-23,v2-spx_oos,CORE,BUY,49.245,107.0455,scheduled
+2007-10-23,v2-spx_oos,LEV,SELL,-49.294,704.5441,scheduled
+2007-12-11,v2-spx_oos,CORE,SELL,-40.024,107.526,scheduled
+2007-12-11,v2-spx_oos,LEV,BUY,39.984,692.772,scheduled
+2007-12-14,v2-spx_oos,CORE,BUY,38.534,104.5506,scheduled
+2007-12-14,v2-spx_oos,LEV,SELL,-38.573,634.4744,scheduled
+2008-01-09,v2-spx_oos,CORE,SELL,-100.0,98.8246,scheduled
+2009-06-04,v2-spx_oos,CORE,BUY,99.95,68.8849,scheduled
+2009-06-18,v2-spx_oos,CORE,SELL,-45.025,67.192,scheduled
+2009-06-18,v2-spx_oos,LEV,BUY,44.98,81.1174,scheduled
+2009-06-25,v2-spx_oos,CORE,BUY,44.043,66.083,scheduled
+2009-06-25,v2-spx_oos,LEV,SELL,-44.087,76.884,scheduled
+2009-07-20,v2-spx_oos,CORE,SELL,-40.024,69.7751,scheduled
+2009-07-20,v2-spx_oos,LEV,BUY,39.984,89.5314,scheduled
+2009-08-03,v2-spx_oos,CORE,SELL,-7.5,73.5852,drift > band
+2009-08-03,v2-spx_oos,LEV,BUY,7.492,104.7014,drift > band
+2009-10-29,v2-spx_oos,CORE,BUY,52.229,77.8898,scheduled
+2009-10-29,v2-spx_oos,LEV,SELL,-52.281,121.4224,scheduled
+2009-11-12,v2-spx_oos,CORE,SELL,-45.025,81.4515,scheduled
+2009-11-12,v2-spx_oos,LEV,BUY,44.98,137.883,scheduled
+2009-11-30,v2-spx_oos,CORE,SELL,-5.32,81.0664,drift > band
+2009-11-30,v2-spx_oos,LEV,BUY,5.315,135.4817,drift > band
+2010-01-25,v2-spx_oos,CORE,BUY,50.304,82.0462,scheduled
+2010-01-25,v2-spx_oos,LEV,SELL,-50.354,139.0743,scheduled
+2010-03-04,v2-spx_oos,CORE,SELL,-50.025,83.7139,scheduled
+2010-03-04,v2-spx_oos,LEV,BUY,49.975,146.3878,scheduled
+2010-04-28,v2-spx_oos,CORE,BUY,52.814,88.9923,scheduled
+2010-04-28,v2-spx_oos,LEV,SELL,-52.867,174.5463,scheduled
+2010-06-09,v2-spx_oos,CORE,SELL,-100.0,80.164,scheduled
+2010-08-05,v2-spx_oos,CORE,BUY,99.95,84.3083,scheduled
+2010-08-24,v2-spx_oos,CORE,SELL,-100.0,79.5765,scheduled
+2010-09-16,v2-spx_oos,CORE,BUY,99.95,84.6688,scheduled
+2010-09-30,v2-spx_oos,CORE,SELL,-50.025,86.8739,scheduled
+2010-09-30,v2-spx_oos,LEV,BUY,49.975,151.0511,scheduled
+2010-11-29,v2-spx_oos,CORE,BUY,51.183,89.479,scheduled
+2010-11-29,v2-spx_oos,LEV,SELL,-51.234,163.4559,scheduled
+2010-12-13,v2-spx_oos,CORE,SELL,-50.025,94.4249,scheduled
+2010-12-13,v2-spx_oos,LEV,BUY,49.975,191.5867,scheduled
+2011-03-16,v2-spx_oos,CORE,BUY,51.112,97.2746,scheduled
+2011-03-16,v2-spx_oos,LEV,SELL,-51.163,206.7693,scheduled
+2011-03-30,v2-spx_oos,CORE,SELL,-50.025,101.0516,scheduled
+2011-03-30,v2-spx_oos,LEV,BUY,49.975,231.0386,scheduled
+2011-04-15,v2-spx_oos,CORE,BUY,49.644,100.4798,scheduled
+2011-04-15,v2-spx_oos,LEV,SELL,-49.694,226.9341,scheduled
+2011-05-02,v2-spx_oos,CORE,SELL,-50.025,104.4975,scheduled
+2011-05-02,v2-spx_oos,LEV,BUY,49.975,254.7517,scheduled
+2011-05-26,v2-spx_oos,CORE,BUY,48.005,100.6551,scheduled
+2011-05-26,v2-spx_oos,LEV,SELL,-48.053,226.9874,scheduled
+2011-07-06,v2-spx_oos,CORE,SELL,-50.025,102.2728,scheduled
+2011-07-06,v2-spx_oos,LEV,BUY,49.975,235.9585,scheduled
+2011-07-28,v2-spx_oos,CORE,BUY,48.722,100.0586,scheduled
+2011-07-28,v2-spx_oos,LEV,SELL,-48.77,219.7688,scheduled
+2011-08-09,v2-spx_oos,CORE,SELL,-100.0,87.3942,scheduled
+2012-01-06,v2-spx_oos,CORE,BUY,99.95,99.3541,scheduled
+2012-01-23,v2-spx_oos,CORE,SELL,-50.025,101.9193,scheduled
+2012-01-23,v2-spx_oos,LEV,BUY,49.975,202.2182,scheduled
+2012-04-24,v2-spx_oos,CORE,BUY,51.876,106.5693,scheduled
+2012-04-24,v2-spx_oos,LEV,SELL,-51.928,228.4026,scheduled
+2012-07-05,v2-spx_oos,CORE,SELL,-50.025,107.1137,scheduled
+2012-07-05,v2-spx_oos,LEV,BUY,49.975,227.7157,scheduled
+2012-10-24,v2-spx_oos,CORE,BUY,51.626,111.642,scheduled
+2012-10-24,v2-spx_oos,LEV,SELL,-51.678,253.8219,scheduled
+2012-12-11,v2-spx_oos,CORE,SELL,-50.025,112.5309,scheduled
+2012-12-11,v2-spx_oos,LEV,BUY,49.975,258.082,scheduled
+2012-12-31,v2-spx_oos,CORE,BUY,49.039,110.6356,scheduled
+2012-12-31,v2-spx_oos,LEV,SELL,-49.088,244.6429,scheduled
+2013-01-15,v2-spx_oos,CORE,SELL,-50.025,115.8878,scheduled
+2013-01-15,v2-spx_oos,LEV,BUY,49.975,280.1986,scheduled
+2013-02-26,v2-spx_oos,CORE,BUY,50.985,118.6049,scheduled
+2013-02-26,v2-spx_oos,LEV,SELL,-51.036,298.8989,scheduled
+2013-03-12,v2-spx_oos,CORE,SELL,-50.025,123.5165,scheduled
+2013-03-12,v2-spx_oos,LEV,BUY,49.975,337.1055,scheduled
+2013-04-16,v2-spx_oos,CORE,BUY,50.162,124.3602,scheduled
+2013-04-16,v2-spx_oos,LEV,SELL,-50.212,342.3004,scheduled
+2013-04-30,v2-spx_oos,CORE,SELL,-50.025,126.7314,scheduled
+2013-04-30,v2-spx_oos,LEV,BUY,49.975,361.3789,scheduled
+2013-06-21,v2-spx_oos,CORE,BUY,50.075,127.698,scheduled
+2013-06-21,v2-spx_oos,LEV,SELL,-50.125,365.9613,scheduled
+2013-07-10,v2-spx_oos,CORE,SELL,-50.025,131.9615,scheduled
+2013-07-10,v2-spx_oos,LEV,BUY,49.975,402.942,scheduled
+2013-08-22,v2-spx_oos,CORE,BUY,49.836,131.9054,scheduled
+2013-08-22,v2-spx_oos,LEV,SELL,-49.885,400.9302,scheduled
+2013-09-12,v2-spx_oos,CORE,SELL,-50.025,135.4571,scheduled
+2013-09-12,v2-spx_oos,LEV,BUY,49.975,433.1364,scheduled
+2013-10-08,v2-spx_oos,CORE,BUY,49.554,134.558,scheduled
+2013-10-08,v2-spx_oos,LEV,SELL,-49.603,423.4859,scheduled
+2013-10-22,v2-spx_oos,CORE,SELL,-50.025,140.5946,scheduled
+2013-10-22,v2-spx_oos,LEV,BUY,49.975,481.475,scheduled
+2014-01-27,v2-spx_oos,CORE,BUY,51.132,144.7118,scheduled
+2014-01-27,v2-spx_oos,LEV,SELL,-51.183,519.5985,scheduled
+2014-02-14,v2-spx_oos,CORE,SELL,-50.025,147.7667,scheduled
+2014-02-14,v2-spx_oos,LEV,BUY,49.975,550.6655,scheduled
+2014-04-14,v2-spx_oos,CORE,BUY,50.002,148.492,scheduled
+2014-04-14,v2-spx_oos,LEV,SELL,-50.053,554.5321,scheduled
+2014-04-29,v2-spx_oos,CORE,SELL,-50.025,152.1853,scheduled
+2014-04-29,v2-spx_oos,LEV,BUY,49.975,596.2101,scheduled
+2014-08-01,v2-spx_oos,CORE,BUY,51.33,157.058,scheduled
+2014-08-01,v2-spx_oos,LEV,SELL,-51.382,650.2679,scheduled
+2014-08-21,v2-spx_oos,CORE,SELL,-50.025,162.3841,scheduled
+2014-08-21,v2-spx_oos,LEV,BUY,49.975,717.2586,scheduled
+2014-10-02,v2-spx_oos,CORE,BUY,48.838,159.1197,scheduled
+2014-10-02,v2-spx_oos,LEV,SELL,-48.887,672.2338,scheduled
+2014-10-31,v2-spx_oos,CORE,SELL,-50.025,165.3475,scheduled
+2014-10-31,v2-spx_oos,LEV,BUY,49.975,747.6453,scheduled
+2014-12-15,v2-spx_oos,CORE,BUY,49.904,165.5113,scheduled
+2014-12-15,v2-spx_oos,LEV,SELL,-49.954,747.0053,scheduled
+2014-12-30,v2-spx_oos,CORE,SELL,-50.025,171.5581,scheduled
+2014-12-30,v2-spx_oos,LEV,BUY,49.975,828.9019,scheduled
+2015-01-08,v2-spx_oos,CORE,BUY,48.868,168.0975,scheduled
+2015-01-08,v2-spx_oos,LEV,SELL,-48.917,777.7509,scheduled
+2015-01-27,v2-spx_oos,CORE,SELL,-50.025,167.2406,scheduled
+2015-01-27,v2-spx_oos,LEV,BUY,49.975,763.0841,scheduled
+2015-01-30,v2-spx_oos,CORE,BUY,49.328,165.2631,scheduled
+2015-01-30,v2-spx_oos,LEV,SELL,-49.377,735.5137,scheduled
+2015-02-13,v2-spx_oos,CORE,SELL,-50.025,172.2668,scheduled
+2015-02-13,v2-spx_oos,LEV,BUY,49.975,830.729,scheduled
+2015-03-30,v2-spx_oos,CORE,BUY,49.525,171.3059,scheduled
+2015-03-30,v2-spx_oos,LEV,SELL,-49.574,812.1484,scheduled
+2015-04-14,v2-spx_oos,CORE,SELL,-50.025,172.8536,scheduled
+2015-04-14,v2-spx_oos,LEV,BUY,49.975,833.1836,scheduled
+2015-05-08,v2-spx_oos,CORE,BUY,50.356,174.5338,scheduled
+2015-05-08,v2-spx_oos,LEV,SELL,-50.407,855.0764,scheduled
+2015-05-22,v2-spx_oos,CORE,SELL,-50.025,176.3215,scheduled
+2015-05-22,v2-spx_oos,LEV,BUY,49.975,880.6658,scheduled
+2015-06-10,v2-spx_oos,CORE,BUY,49.041,173.284,scheduled
+2015-06-10,v2-spx_oos,LEV,SELL,-49.091,834.5736,scheduled
+2015-06-24,v2-spx_oos,CORE,SELL,-50.025,176.0814,scheduled
+2015-06-24,v2-spx_oos,LEV,BUY,49.975,874.2933,scheduled
+2015-06-29,v2-spx_oos,CORE,BUY,49.064,173.0291,scheduled
+2015-06-29,v2-spx_oos,LEV,SELL,-49.113,829.1868,scheduled
+2015-07-17,v2-spx_oos,CORE,SELL,-50.025,176.5554,scheduled
+2015-07-17,v2-spx_oos,LEV,BUY,49.975,877.4454,scheduled
+2015-07-28,v2-spx_oos,CORE,BUY,48.857,172.8128,scheduled
+2015-07-28,v2-spx_oos,LEV,SELL,-48.906,822.0556,scheduled
+2015-08-26,v2-spx_oos,CORE,SELL,-100.0,159.7473,scheduled
+2015-10-28,v2-spx_oos,CORE,BUY,99.95,173.0508,scheduled
+2015-11-11,v2-spx_oos,CORE,SELL,-50.025,174.6225,scheduled
+2015-11-11,v2-spx_oos,LEV,BUY,49.975,815.4513,scheduled
+2015-12-14,v2-spx_oos,CORE,BUY,48.107,168.9294,scheduled
+2015-12-14,v2-spx_oos,LEV,SELL,-48.155,732.714,scheduled
+2016-01-11,v2-spx_oos,CORE,SELL,-100.0,162.3156,scheduled
+2016-03-16,v2-spx_oos,CORE,BUY,99.95,169.5395,scheduled
+2016-03-31,v2-spx_oos,CORE,SELL,-50.025,174.0572,scheduled
+2016-03-31,v2-spx_oos,LEV,BUY,49.975,775.353,scheduled
+2016-05-20,v2-spx_oos,CORE,BUY,49.545,173.2203,scheduled
+2016-05-20,v2-spx_oos,LEV,SELL,-49.595,759.2135,scheduled
+2016-06-06,v2-spx_oos,CORE,SELL,-50.025,178.1062,scheduled
+2016-06-06,v2-spx_oos,LEV,BUY,49.975,824.0932,scheduled
+2016-06-23,v2-spx_oos,CORE,BUY,49.954,178.2762,scheduled
+2016-06-23,v2-spx_oos,LEV,SELL,-50.004,825.0215,scheduled
+2016-07-08,v2-spx_oos,CORE,SELL,-50.025,179.3298,scheduled
+2016-07-08,v2-spx_oos,LEV,BUY,49.975,832.316,scheduled
+2016-07-11,v2-spx_oos,CORE,BUY,5.487,181.1482,drift > band
+2016-07-11,v2-spx_oos,LEV,SELL,-5.493,857.4131,drift > band
+2016-09-12,v2-spx_oos,CORE,SELL,-5.334,180.4685,drift > band
+2016-09-12,v2-spx_oos,LEV,BUY,5.328,842.8416,drift > band
+2016-09-14,v2-spx_oos,CORE,BUY,50.128,181.2332,scheduled
+2016-09-14,v2-spx_oos,LEV,SELL,-50.179,852.481,scheduled
+2016-11-14,v2-spx_oos,CORE,SELL,-50.025,185.3426,scheduled
+2016-11-14,v2-spx_oos,LEV,BUY,49.975,904.888,scheduled
+2017-03-02,v2-spx_oos,CORE,BUY,4.966,205.789,drift > band
+2017-03-02,v2-spx_oos,LEV,SELL,-4.971,1226.4287,drift > band
+2017-04-13,v2-spx_oos,CORE,BUY,48.811,201.5767,scheduled
+2017-04-13,v2-spx_oos,LEV,SELL,-48.86,1147.7772,scheduled
+2017-04-28,v2-spx_oos,CORE,SELL,-50.025,206.1148,scheduled
+2017-04-28,v2-spx_oos,LEV,BUY,49.975,1224.5372,scheduled
+2017-08-22,v2-spx_oos,CORE,BUY,50.797,211.1687,scheduled
+2017-08-22,v2-spx_oos,LEV,SELL,-50.848,1297.8435,scheduled
+2017-09-06,v2-spx_oos,CORE,SELL,-50.025,214.0037,scheduled
+2017-09-06,v2-spx_oos,LEV,BUY,49.975,1348.2795,scheduled
+2018-01-08,v2-spx_oos,CORE,BUY,5.216,239.3456,drift > band
+2018-01-08,v2-spx_oos,LEV,SELL,-5.221,1859.4085,drift > band
+2018-02-05,v2-spx_oos,CORE,BUY,49.82,239.4683,scheduled
+2018-02-05,v2-spx_oos,LEV,SELL,-49.87,1850.7267,scheduled
+2018-02-28,v2-spx_oos,CORE,SELL,-35.023,241.4211,scheduled
+2018-02-28,v2-spx_oos,LEV,BUY,34.988,1861.9346,scheduled
+2018-03-02,v2-spx_oos,CORE,BUY,33.293,232.7689,scheduled
+2018-03-02,v2-spx_oos,LEV,SELL,-33.327,1666.4821,scheduled
+2018-03-16,v2-spx_oos,CORE,SELL,-50.025,241.3506,scheduled
+2018-03-16,v2-spx_oos,LEV,BUY,49.975,1851.8297,scheduled
+2018-03-21,v2-spx_oos,CORE,BUY,49.263,238.1852,scheduled
+2018-03-21,v2-spx_oos,LEV,SELL,-49.313,1777.9728,scheduled
+2018-04-20,v2-spx_oos,CORE,SELL,-40.024,236.3477,scheduled
+2018-04-20,v2-spx_oos,LEV,BUY,39.984,1708.937,scheduled
+2018-04-23,v2-spx_oos,CORE,SELL,-5.29,234.9849,drift > band
+2018-04-23,v2-spx_oos,LEV,BUY,5.285,1678.8409,drift > band
+2018-04-25,v2-spx_oos,CORE,BUY,44.123,231.1602,scheduled
+2018-04-25,v2-spx_oos,LEV,SELL,-44.167,1596.7397,scheduled
+2018-05-14,v2-spx_oos,CORE,SELL,-50.025,240.3306,scheduled
+2018-05-14,v2-spx_oos,LEV,BUY,49.975,1787.1355,scheduled
+2018-07-02,v2-spx_oos,CORE,BUY,49.228,238.0272,scheduled
+2018-07-02,v2-spx_oos,LEV,SELL,-49.277,1719.5515,scheduled
+2018-07-17,v2-spx_oos,CORE,SELL,-50.025,245.9406,scheduled
+2018-07-17,v2-spx_oos,LEV,BUY,49.975,1891.3155,scheduled
+2018-10-11,v2-spx_oos,CORE,BUY,49.462,245.8206,scheduled
+2018-10-11,v2-spx_oos,LEV,SELL,-49.512,1853.8145,scheduled
+2018-10-31,v2-spx_oos,CORE,SELL,-100.0,240.116,scheduled
+2019-02-15,v2-spx_oos,CORE,BUY,99.95,246.6137,scheduled
+2019-03-04,v2-spx_oos,CORE,SELL,-50.025,251.2897,scheduled
+2019-03-04,v2-spx_oos,LEV,BUY,49.975,1845.5036,scheduled
+2019-05-08,v2-spx_oos,CORE,BUY,50.81,257.7115,scheduled
+2019-05-08,v2-spx_oos,LEV,SELL,-50.861,1958.9591,scheduled
+2019-06-12,v2-spx_oos,CORE,SELL,-50.025,258.7064,scheduled
+2019-06-12,v2-spx_oos,LEV,BUY,49.975,1957.991,scheduled
+2019-08-06,v2-spx_oos,CORE,BUY,49.365,257.5059,scheduled
+2019-08-06,v2-spx_oos,LEV,SELL,-49.414,1903.7781,scheduled
+2019-09-09,v2-spx_oos,CORE,SELL,-45.025,269.4215,scheduled
+2019-09-09,v2-spx_oos,LEV,BUY,44.98,2146.8023,scheduled
+2019-09-11,v2-spx_oos,CORE,SELL,-5.122,268.8181,drift > band
+2019-09-11,v2-spx_oos,LEV,BUY,5.117,2131.6844,drift > band
+2019-10-04,v2-spx_oos,CORE,BUY,48.801,263.4273,scheduled
+2019-10-04,v2-spx_oos,LEV,SELL,-48.849,1994.9631,scheduled
+2019-10-18,v2-spx_oos,CORE,SELL,-50.025,270.2585,scheduled
+2019-10-18,v2-spx_oos,LEV,BUY,49.975,2145.5859,scheduled
+2020-01-17,v2-spx_oos,CORE,BUY,5.125,301.6021,drift > band
+2020-01-17,v2-spx_oos,LEV,SELL,-5.13,2941.5895,drift > band
+2020-01-28,v2-spx_oos,CORE,BUY,48.888,295.5646,scheduled
+2020-01-28,v2-spx_oos,LEV,SELL,-48.937,2762.6612,scheduled
+2020-02-11,v2-spx_oos,CORE,SELL,-50.025,305.6573,scheduled
+2020-02-11,v2-spx_oos,LEV,BUY,49.975,3041.9122,scheduled
+2020-02-25,v2-spx_oos,CORE,BUY,47.96,294.5461,scheduled
+2020-02-25,v2-spx_oos,LEV,SELL,-48.008,2706.687,scheduled
+2020-03-12,v2-spx_oos,CORE,SELL,-100.0,232.771,scheduled
+2020-06-01,v2-spx_oos,CORE,BUY,99.95,277.6934,scheduled
+2020-06-17,v2-spx_oos,CORE,SELL,-35.023,287.251,scheduled
+2020-06-17,v2-spx_oos,LEV,BUY,34.988,1855.1266,scheduled
+2020-07-07,v2-spx_oos,CORE,BUY,5.221,289.7185,drift > band
+2020-07-07,v2-spx_oos,LEV,SELL,-5.226,1889.5964,drift > band
+2020-07-13,v2-spx_oos,CORE,SELL,-19.403,294.082,drift > band
+2020-07-13,v2-spx_oos,LEV,BUY,19.384,1973.9105,drift > band
+2020-09-03,v2-spx_oos,CORE,BUY,5.085,326.9139,drift > band
+2020-09-03,v2-spx_oos,LEV,SELL,-5.091,2691.455,drift > band
+2020-09-21,v2-spx_oos,CORE,BUY,5.505,300.3965,drift > band
+2020-09-21,v2-spx_oos,LEV,SELL,-5.51,2065.3973,drift > band
+2020-09-23,v2-spx_oos,CORE,BUY,40.72,305.1925,scheduled
+2020-09-23,v2-spx_oos,LEV,SELL,-40.761,2165.7375,scheduled
+2020-10-12,v2-spx_oos,CORE,SELL,-50.025,322.4304,scheduled
+2020-10-12,v2-spx_oos,LEV,BUY,49.975,2534.6655,scheduled
+2020-10-13,v2-spx_oos,CORE,BUY,5.365,324.9115,drift > band
+2020-10-13,v2-spx_oos,LEV,SELL,-5.371,2592.0646,drift > band
+2020-10-19,v2-spx_oos,CORE,SELL,-5.527,321.5635,drift > band
+2020-10-19,v2-spx_oos,LEV,BUY,5.521,2511.5591,drift > band
+2020-10-27,v2-spx_oos,CORE,BUY,48.605,313.3642,scheduled
+2020-10-27,v2-spx_oos,LEV,SELL,-48.654,2319.1824,scheduled
+2020-11-10,v2-spx_oos,CORE,SELL,-45.025,326.0274,scheduled
+2020-11-10,v2-spx_oos,LEV,BUY,44.98,2587.9633,scheduled
+2020-11-16,v2-spx_oos,CORE,BUY,6.003,332.9356,drift > band
+2020-11-16,v2-spx_oos,LEV,SELL,-6.009,2752.2741,drift > band
+2020-11-18,v2-spx_oos,CORE,SELL,-5.023,332.871,drift > band
+2020-11-18,v2-spx_oos,LEV,BUY,5.018,2749.4743,drift > band
+2021-01-28,v2-spx_oos,CORE,BUY,46.991,348.6004,scheduled
+2021-01-28,v2-spx_oos,LEV,SELL,-47.038,3125.5647,scheduled
+2021-02-11,v2-spx_oos,CORE,SELL,-50.025,362.3828,scheduled
+2021-02-11,v2-spx_oos,LEV,BUY,49.975,3497.9062,scheduled
+2021-07-12,v2-spx_oos,CORE,BUY,5.063,405.9581,drift > band
+2021-07-12,v2-spx_oos,LEV,SELL,-5.068,4802.0487,drift > band
+2021-09-22,v2-spx_oos,CORE,BUY,49.98,407.8386,scheduled
+2021-09-22,v2-spx_oos,LEV,SELL,-50.03,4830.1004,scheduled
+2021-10-20,v2-spx_oos,CORE,SELL,-50.025,421.943,scheduled
+2021-10-20,v2-spx_oos,LEV,BUY,49.975,5316.1949,scheduled
+2021-12-02,v2-spx_oos,CORE,BUY,49.753,421.5689,scheduled
+2021-12-02,v2-spx_oos,LEV,SELL,-49.803,5269.719,scheduled
+2021-12-16,v2-spx_oos,CORE,SELL,-50.025,441.9959,scheduled
+2021-12-16,v2-spx_oos,LEV,BUY,49.975,6046.2732,scheduled
+2022-01-19,v2-spx_oos,CORE,BUY,48.402,429.9955,scheduled
+2022-01-19,v2-spx_oos,LEV,SELL,-48.451,5528.5344,scheduled
+2022-02-25,v2-spx_oos,CORE,SELL,-100.0,403.2269,scheduled
+2022-03-29,v2-spx_oos,CORE,BUY,99.95,433.1107,scheduled
+2022-04-27,v2-spx_oos,CORE,SELL,-100.0,392.8332,scheduled
+2022-12-05,v2-spx_oos,CORE,BUY,99.95,383.5326,scheduled
+2022-12-20,v2-spx_oos,CORE,SELL,-100.0,361.7154,scheduled
+2023-01-26,v2-spx_oos,CORE,BUY,99.95,384.5115,scheduled
+2023-02-09,v2-spx_oos,CORE,SELL,-50.025,395.2706,scheduled
+2023-02-09,v2-spx_oos,LEV,BUY,49.975,3374.4639,scheduled
+2023-03-14,v2-spx_oos,CORE,BUY,46.59,372.4649,scheduled
+2023-03-14,v2-spx_oos,LEV,SELL,-46.637,2778.9287,scheduled
+2023-04-03,v2-spx_oos,CORE,SELL,-50.025,391.4558,scheduled
+2023-04-03,v2-spx_oos,LEV,BUY,49.975,3192.8293,scheduled
+2023-08-18,v2-spx_oos,CORE,BUY,51.65,416.4739,scheduled
+2023-08-18,v2-spx_oos,LEV,SELL,-51.701,3636.2123,scheduled
+2023-09-01,v2-spx_oos,CORE,SELL,-50.025,435.502,scheduled
+2023-09-01,v2-spx_oos,LEV,BUY,49.975,4130.6323,scheduled
+2023-09-11,v2-spx_oos,CORE,BUY,49.341,430.7641,scheduled
+2023-09-11,v2-spx_oos,LEV,SELL,-49.39,3987.1882,scheduled
+2023-11-08,v2-spx_oos,CORE,SELL,-50.025,421.9741,scheduled
+2023-11-08,v2-spx_oos,LEV,BUY,49.975,3642.0065,scheduled
+2024-01-30,v2-spx_oos,CORE,BUY,5.114,475.0152,drift > band
+2024-01-30,v2-spx_oos,LEV,SELL,-5.119,5034.4886,drift > band
+2024-04-18,v2-spx_oos,CORE,BUY,50.402,487.5836,scheduled
+2024-04-18,v2-spx_oos,LEV,SELL,-50.452,5261.9811,scheduled
+2024-05-09,v2-spx_oos,CORE,SELL,-50.025,502.5419,scheduled
+2024-05-09,v2-spx_oos,LEV,BUY,49.975,5705.0697,scheduled
+2024-08-05,v2-spx_oos,CORE,BUY,48.521,498.5698,scheduled
+2024-08-05,v2-spx_oos,LEV,SELL,-48.569,5345.0677,scheduled
+2024-08-20,v2-spx_oos,CORE,SELL,-45.025,544.8661,scheduled
+2024-08-20,v2-spx_oos,LEV,BUY,44.98,6934.3746,scheduled
+2024-08-29,v2-spx_oos,CORE,SELL,-4.993,545.9966,drift > band
+2024-08-29,v2-spx_oos,LEV,BUY,4.988,6951.4007,drift > band
+2024-09-11,v2-spx_oos,CORE,BUY,48.745,534.683,scheduled
+2024-09-11,v2-spx_oos,LEV,SELL,-48.794,6486.7448,scheduled
+2024-09-25,v2-spx_oos,CORE,SELL,-50.025,558.2569,scheduled
+2024-09-25,v2-spx_oos,LEV,BUY,49.975,7342.1733,scheduled
+2024-10-08,v2-spx_oos,CORE,BUY,49.775,557.5532,scheduled
+2024-10-08,v2-spx_oos,LEV,SELL,-49.825,7281.8539,scheduled
+2024-10-22,v2-spx_oos,CORE,SELL,-50.025,567.9434,scheduled
+2024-10-22,v2-spx_oos,LEV,BUY,49.975,7658.8033,scheduled
+2024-11-01,v2-spx_oos,CORE,BUY,48.988,558.4328,scheduled
+2024-11-01,v2-spx_oos,LEV,SELL,-49.037,7246.0825,scheduled
+2024-11-15,v2-spx_oos,CORE,SELL,-50.025,576.4177,scheduled
+2024-11-15,v2-spx_oos,LEV,BUY,49.975,7917.423,scheduled
+2024-12-19,v2-spx_oos,CORE,BUY,49.755,578.0208,scheduled
+2024-12-19,v2-spx_oos,LEV,SELL,-49.805,7877.7441,scheduled
+2025-01-23,v2-spx_oos,CORE,SELL,-50.025,594.128,scheduled
+2025-01-23,v2-spx_oos,LEV,BUY,49.975,8448.6569,scheduled
+2025-02-27,v2-spx_oos,CORE,BUY,48.897,585.3504,scheduled
+2025-02-27,v2-spx_oos,LEV,SELL,-48.946,7980.1925,scheduled
+2025-04-08,v2-spx_oos,CORE,SELL,-100.0,513.3449,scheduled
+2025-05-15,v2-spx_oos,CORE,BUY,99.95,576.0056,scheduled
+2025-05-30,v2-spx_oos,CORE,SELL,-50.025,579.3205,scheduled
+2025-05-30,v2-spx_oos,LEV,BUY,49.975,6960.8948,scheduled
+2025-09-16,v2-spx_oos,CORE,BUY,5.06,652.6005,drift > band
+2025-09-16,v2-spx_oos,LEV,SELL,-5.065,9608.2946,drift > band
+2025-10-17,v2-spx_oos,CORE,BUY,49.641,652.4608,scheduled
+2025-10-17,v2-spx_oos,LEV,SELL,-49.691,9488.1485,scheduled
+2025-10-31,v2-spx_oos,CORE,SELL,-50.025,677.7282,scheduled
+2025-10-31,v2-spx_oos,LEV,BUY,49.975,10579.7362,scheduled
+2025-11-19,v2-spx_oos,CORE,BUY,47.971,653.7273,scheduled
+2025-11-19,v2-spx_oos,LEV,SELL,-48.019,9427.2872,scheduled
+2025-12-04,v2-spx_oos,CORE,SELL,-50.025,677.9855,scheduled
+2025-12-04,v2-spx_oos,LEV,BUY,49.975,10457.631,scheduled
+2026-02-18,v2-spx_oos,CORE,BUY,49.431,678.7188,scheduled
+2026-02-18,v2-spx_oos,LEV,SELL,-49.48,10253.5829,scheduled
+2026-04-13,v2-spx_oos,CORE,SELL,-50.025,673.9956,scheduled
+2026-04-13,v2-spx_oos,LEV,BUY,49.975,9806.7193,scheduled
+2026-04-15,v2-spx_oos,CORE,BUY,6.264,691.7557,drift > band
+2026-04-15,v2-spx_oos,LEV,SELL,-6.27,10588.683,drift > band
+2026-07-28,v2-spx_oos,CORE,BUY,47.209,737.359,scheduled
+2026-07-28,v2-spx_oos,LEV,SELL,-47.257,12359.8709,scheduled
+2026-08-11,v2-spx_oos,CORE,SELL,-50.025,772.6115,scheduled
+2026-08-11,v2-spx_oos,LEV,BUY,49.975,14124.5402,scheduled
+2026-10-27,v2-spx_oos,CORE,BUY,48.996,767.34,scheduled
+2026-10-27,v2-spx_oos,LEV,SELL,-49.045,13502.2719,scheduled
